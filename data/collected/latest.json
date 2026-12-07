@@ -2428,6 +2428,48 @@
   },
   {
    "kind": "notice",
+   "title": "2026年国家社科基金冷门绝学研究专项立项名单公布",
+   "url": "https://www.nopss.gov.cn/n1/2026/1204/c431029-40845890.html",
+   "source": "全国哲学社会科学工作办公室·专项与后期资助",
+   "date": "2026-12-04",
+   "authors": [],
+   "affiliation": "",
+   "direction": "",
+   "guangxi_related": false,
+   "verified": true,
+   "evidence": [],
+   "extra": {
+    "funder": "国家社科基金",
+    "attachments": [
+     "https://download.people.com.cn/yunying4/sixteen17963688871.pdf",
+     "https://download.people.com.cn/yunying4/sixteen17963689111.pdf"
+    ],
+    "projects_found": 0
+   }
+  },
+  {
+   "kind": "notice",
+   "title": "2026年国家社科基金冷门绝学研究专项立项名单公布",
+   "url": "http://www.nopss.gov.cn/n1/2026/1204/c431029-40845890.html",
+   "source": "全国哲学社会科学工作办公室·通知公告",
+   "date": "2026-12-04",
+   "authors": [],
+   "affiliation": "",
+   "direction": "",
+   "guangxi_related": false,
+   "verified": true,
+   "evidence": [],
+   "extra": {
+    "funder": "国家社科基金",
+    "attachments": [
+     "https://download.people.com.cn/yunying4/sixteen17963688871.pdf",
+     "https://download.people.com.cn/yunying4/sixteen17963689111.pdf"
+    ],
+    "projects_found": 0
+   }
+  },
+  {
+   "kind": "notice",
    "title": "2026年度《国家哲学社会科学成果文库》入选名单公布",
    "url": "http://www.nopss.gov.cn/n1/2026/1125/c431033-40840436.html",
    "source": "全国哲学社会科学工作办公室·通知公告",
@@ -2490,6 +2532,174 @@
   },
   {
    "kind": "paper",
+   "title": "Homesick: Race and exclusion in rural New England By EmilyWalton. Stanford, CA: Stanford University Press, 2025. 164 pp.",
+   "url": "https://doi.org/10.1111/amet.70155",
+   "source": "American Ethnologist",
+   "date": "2026-12-02",
+   "authors": [
+    "Rhea Rahman"
+   ],
+   "affiliation": "Department of Anthropology Brooklyn College",
+   "direction": "",
+   "guangxi_related": false,
+   "verified": true,
+   "evidence": [],
+   "extra": {
+    "summary": "",
+    "lang": "en",
+    "source_theme": "国外理论前沿",
+    "via": "crossref"
+   }
+  },
+  {
+   "kind": "paper",
+   "title": "The ethnographic case Edited by EmilyYates‐Doerr and ChristineLabuski. 2nd ed. Manchester: Mattering, 2023. 256 pp.",
+   "url": "https://doi.org/10.1111/amet.70158",
+   "source": "American Ethnologist",
+   "date": "2026-12-02",
+   "authors": [
+    "Iddo Tavory"
+   ],
+   "affiliation": "Department of Sociology University of Toronto",
+   "direction": "",
+   "guangxi_related": false,
+   "verified": true,
+   "evidence": [],
+   "extra": {
+    "summary": "",
+    "lang": "en",
+    "source_theme": "国外理论前沿",
+    "via": "crossref"
+   }
+  },
+  {
+   "kind": "paper",
+   "title": "Lives altered by war: Civilian volunteering amidst the Donbas war in Ukraine By NataliiaStepaniuk. Montreal: McGill‐Queen's University Press, 2025. 270 pp.",
+   "url": "https://doi.org/10.1111/amet.70146",
+   "source": "American Ethnologist",
+   "date": "2026-12-02",
+   "authors": [
+    "Huseyn Aliyev"
+   ],
+   "affiliation": "Center for Russian, Central and East European Studies University of Glasgow",
+   "direction": "",
+   "guangxi_related": false,
+   "verified": true,
+   "evidence": [],
+   "extra": {
+    "summary": "",
+    "lang": "en",
+    "source_theme": "国外理论前沿",
+    "via": "crossref"
+   }
+  },
+  {
+   "kind": "paper",
+   "title": "Demilitarizing the future Edited by DarcieDeAngelo, RebeccaKastleman, JoshuaReno, and LeahZani. London: Anthem, 2025. 158 pp.",
+   "url": "https://doi.org/10.1111/amet.70154",
+   "source": "American Ethnologist",
+   "date": "2026-11-30",
+   "authors": [
+    "Dat Nguyen"
+   ],
+   "affiliation": "NIOD Institute for War, Holocaust and Genocide Studies",
+   "direction": "",
+   "guangxi_related": false,
+   "verified": true,
+   "evidence": [],
+   "extra": {
+    "summary": "",
+    "lang": "en",
+    "source_theme": "国外理论前沿",
+    "via": "crossref"
+   }
+  },
+  {
+   "kind": "paper",
+   "title": "Peasants to paupers: Land, class, and kinship in central Kenya By PeterLockwood. Cambridge: Cambridge University Press, 2026. 265 pp.",
+   "url": "https://doi.org/10.1111/amet.70151",
+   "source": "American Ethnologist",
+   "date": "2026-11-30",
+   "authors": [
+    "Angelique Haugerud"
+   ],
+   "affiliation": "Department of Anthropology Rutgers University",
+   "direction": "",
+   "guangxi_related": false,
+   "verified": true,
+   "evidence": [],
+   "extra": {
+    "summary": "",
+    "lang": "en",
+    "source_theme": "国外理论前沿",
+    "via": "crossref"
+   }
+  },
+  {
+   "kind": "paper",
+   "title": "Enduring otherwise: Muslim queer and trans worldmaking in Indonesia By FerdiansyahThajib. New York: New York University Press, 2026. 208 pp.",
+   "url": "https://doi.org/10.1111/amet.70152",
+   "source": "American Ethnologist",
+   "date": "2026-11-30",
+   "authors": [
+    "Benjamin Hegarty"
+   ],
+   "affiliation": "Kirby Institute, UNSW Sydney",
+   "direction": "",
+   "guangxi_related": false,
+   "verified": true,
+   "evidence": [],
+   "extra": {
+    "summary": "",
+    "lang": "en",
+    "source_theme": "国外理论前沿",
+    "via": "crossref"
+   }
+  },
+  {
+   "kind": "paper",
+   "title": "Towers of ivory and steel: How Israeli universities deny Palestinian freedom By MayaWind. New York: Verso, 2024. 288 pp.",
+   "url": "https://doi.org/10.1111/amet.70149",
+   "source": "American Ethnologist",
+   "date": "2026-11-30",
+   "authors": [
+    "Ilana Feldman"
+   ],
+   "affiliation": "Department of Anthropology George Washington University",
+   "direction": "",
+   "guangxi_related": false,
+   "verified": true,
+   "evidence": [],
+   "extra": {
+    "summary": "",
+    "lang": "en",
+    "source_theme": "国外理论前沿",
+    "via": "crossref"
+   }
+  },
+  {
+   "kind": "paper",
+   "title": "Immunity on trial: Ethiopian courts, Chinese corporations, and contestations over sovereignty By MiriamDriessen. Oakland: University of California Press, 2026. 218 pp.",
+   "url": "https://doi.org/10.1111/amet.70148",
+   "source": "American Ethnologist",
+   "date": "2026-11-30",
+   "authors": [
+    "Liang Chen"
+   ],
+   "affiliation": "Australian Centre on China in the World, College of Asia and the Pacific",
+   "direction": "",
+   "guangxi_related": false,
+   "verified": true,
+   "evidence": [],
+   "extra": {
+    "summary": "",
+    "lang": "en",
+    "source_theme": "国外理论前沿",
+    "via": "crossref"
+   }
+  },
+  {
+   "kind": "paper",
    "title": "Money, value, and the state: Sovereignty and citizenship in East Africa By Kevin P.Donovan. Cambridge: Cambridge University Press, 2024. 386 pp.",
    "url": "https://doi.org/10.1111/amet.70147",
    "source": "American Ethnologist",
@@ -2574,6 +2784,27 @@
   },
   {
    "kind": "paper",
+   "title": "Ongoing return: Mapping memory and storytelling in Palestine By RanaBarakat. Chapel Hill, NC: University of North Carolina Press, 2026. 283 pp.",
+   "url": "https://doi.org/10.1111/amet.70150",
+   "source": "American Ethnologist",
+   "date": "2026-11-25",
+   "authors": [
+    "Eman Ghanayem"
+   ],
+   "affiliation": "Department of English University of San Diego",
+   "direction": "",
+   "guangxi_related": false,
+   "verified": true,
+   "evidence": [],
+   "extra": {
+    "summary": "",
+    "lang": "en",
+    "source_theme": "国外理论前沿",
+    "via": "crossref"
+   }
+  },
+  {
+   "kind": "paper",
    "title": "Unjust developments: Building inequalities in Ethiopia's capital By MarcoDi Nunzio. New York: Fordham University Press, 2026. 288 pp.",
    "url": "https://doi.org/10.1111/amet.70153",
    "source": "American Ethnologist",
@@ -2595,14 +2826,161 @@
   },
   {
    "kind": "paper",
-   "title": "Ongoing return: Mapping memory and storytelling in Palestine By RanaBarakat. Chapel Hill, NC: University of North Carolina Press, 2026. 283 pp.",
-   "url": "https://doi.org/10.1111/amet.70150",
+   "title": "Homesick: Race and exclusion in rural New England By EmilyWalton. Stanford, CA: Stanford University Press, 2025. 164 pp.",
+   "url": "https://doi.org/10.1111/amet.70155",
    "source": "American Ethnologist",
-   "date": "2026-11-25",
+   "date": "2026-12-02",
    "authors": [
-    "Eman Ghanayem"
+    "Rhea Rahman"
    ],
-   "affiliation": "Department of English University of San Diego",
+   "affiliation": "Department of Anthropology Brooklyn College",
+   "direction": "",
+   "guangxi_related": false,
+   "verified": true,
+   "evidence": [],
+   "extra": {
+    "summary": "",
+    "lang": "en",
+    "source_theme": "国外理论前沿",
+    "via": "crossref"
+   }
+  },
+  {
+   "kind": "paper",
+   "title": "The ethnographic case Edited by EmilyYates‐Doerr and ChristineLabuski. 2nd ed. Manchester: Mattering, 2023. 256 pp.",
+   "url": "https://doi.org/10.1111/amet.70158",
+   "source": "American Ethnologist",
+   "date": "2026-12-02",
+   "authors": [
+    "Iddo Tavory"
+   ],
+   "affiliation": "Department of Sociology University of Toronto",
+   "direction": "",
+   "guangxi_related": false,
+   "verified": true,
+   "evidence": [],
+   "extra": {
+    "summary": "",
+    "lang": "en",
+    "source_theme": "国外理论前沿",
+    "via": "crossref"
+   }
+  },
+  {
+   "kind": "paper",
+   "title": "Lives altered by war: Civilian volunteering amidst the Donbas war in Ukraine By NataliiaStepaniuk. Montreal: McGill‐Queen's University Press, 2025. 270 pp.",
+   "url": "https://doi.org/10.1111/amet.70146",
+   "source": "American Ethnologist",
+   "date": "2026-12-02",
+   "authors": [
+    "Huseyn Aliyev"
+   ],
+   "affiliation": "Center for Russian, Central and East European Studies University of Glasgow",
+   "direction": "",
+   "guangxi_related": false,
+   "verified": true,
+   "evidence": [],
+   "extra": {
+    "summary": "",
+    "lang": "en",
+    "source_theme": "国外理论前沿",
+    "via": "crossref"
+   }
+  },
+  {
+   "kind": "paper",
+   "title": "Demilitarizing the future Edited by DarcieDeAngelo, RebeccaKastleman, JoshuaReno, and LeahZani. London: Anthem, 2025. 158 pp.",
+   "url": "https://doi.org/10.1111/amet.70154",
+   "source": "American Ethnologist",
+   "date": "2026-11-30",
+   "authors": [
+    "Dat Nguyen"
+   ],
+   "affiliation": "NIOD Institute for War, Holocaust and Genocide Studies",
+   "direction": "",
+   "guangxi_related": false,
+   "verified": true,
+   "evidence": [],
+   "extra": {
+    "summary": "",
+    "lang": "en",
+    "source_theme": "国外理论前沿",
+    "via": "crossref"
+   }
+  },
+  {
+   "kind": "paper",
+   "title": "Peasants to paupers: Land, class, and kinship in central Kenya By PeterLockwood. Cambridge: Cambridge University Press, 2026. 265 pp.",
+   "url": "https://doi.org/10.1111/amet.70151",
+   "source": "American Ethnologist",
+   "date": "2026-11-30",
+   "authors": [
+    "Angelique Haugerud"
+   ],
+   "affiliation": "Department of Anthropology Rutgers University",
+   "direction": "",
+   "guangxi_related": false,
+   "verified": true,
+   "evidence": [],
+   "extra": {
+    "summary": "",
+    "lang": "en",
+    "source_theme": "国外理论前沿",
+    "via": "crossref"
+   }
+  },
+  {
+   "kind": "paper",
+   "title": "Enduring otherwise: Muslim queer and trans worldmaking in Indonesia By FerdiansyahThajib. New York: New York University Press, 2026. 208 pp.",
+   "url": "https://doi.org/10.1111/amet.70152",
+   "source": "American Ethnologist",
+   "date": "2026-11-30",
+   "authors": [
+    "Benjamin Hegarty"
+   ],
+   "affiliation": "Kirby Institute, UNSW Sydney",
+   "direction": "",
+   "guangxi_related": false,
+   "verified": true,
+   "evidence": [],
+   "extra": {
+    "summary": "",
+    "lang": "en",
+    "source_theme": "国外理论前沿",
+    "via": "crossref"
+   }
+  },
+  {
+   "kind": "paper",
+   "title": "Towers of ivory and steel: How Israeli universities deny Palestinian freedom By MayaWind. New York: Verso, 2024. 288 pp.",
+   "url": "https://doi.org/10.1111/amet.70149",
+   "source": "American Ethnologist",
+   "date": "2026-11-30",
+   "authors": [
+    "Ilana Feldman"
+   ],
+   "affiliation": "Department of Anthropology George Washington University",
+   "direction": "",
+   "guangxi_related": false,
+   "verified": true,
+   "evidence": [],
+   "extra": {
+    "summary": "",
+    "lang": "en",
+    "source_theme": "国外理论前沿",
+    "via": "crossref"
+   }
+  },
+  {
+   "kind": "paper",
+   "title": "Immunity on trial: Ethiopian courts, Chinese corporations, and contestations over sovereignty By MiriamDriessen. Oakland: University of California Press, 2026. 218 pp.",
+   "url": "https://doi.org/10.1111/amet.70148",
+   "source": "American Ethnologist",
+   "date": "2026-11-30",
+   "authors": [
+    "Liang Chen"
+   ],
+   "affiliation": "Australian Centre on China in the World, College of Asia and the Pacific",
    "direction": "",
    "guangxi_related": false,
    "verified": true,
@@ -2742,12 +3120,14 @@
   },
   {
    "kind": "paper",
-   "title": "Failing at Failing",
-   "url": "https://doi.org/10.14506/ca41.4.06",
-   "source": "Cultural Anthropology",
-   "date": "2026-11-18",
+   "title": "Fishing with Firelight",
+   "url": "https://doi.org/10.1086/743590",
+   "source": "Current Anthropology",
+   "date": "2026-12-01",
    "authors": [
-    "Emiko Stock"
+    "Nathaniel J. Dominy",
+    "Smithy Clark",
+    "Catherine Hobaiter"
    ],
    "affiliation": "",
    "direction": "",
@@ -2755,7 +3135,7 @@
    "verified": true,
    "evidence": [],
    "extra": {
-    "summary": "<jats:p>Failing at Failing brings together an essay and a soundwork to ask what becomes of feminist “homework” under the fractured temporalities of contemporary academic life. Moving between Cairo and Phnom Penh, I trace how serial relocations—propelled by precarity, institutional demands, and shifting migration regimes—rework “home” into a multi-sited, uneasy condition rather than a stable ground. The soundwork does not illustrate the text so much as it works through immersion. Composed of voice messages, urban ambiences, and translational off-keys, it practices “listening with a feminist ear,” to use the terms of Sara Ahmed and Pavitra Sundar: an attunement to the quiet, the partial, and the unsayable. Failure thus emerges as a condition saturating relations of work, care, and belonging. Together, essay and sound hold failure not as breakdown, but as the very texture and tempo of dislocated academic lives now.</jats:p>",
+    "summary": "",
     "lang": "en",
     "source_theme": "国外理论前沿",
     "via": "crossref"
@@ -2763,12 +3143,12 @@
   },
   {
    "kind": "paper",
-   "title": "Powering Comfort: Electricity and the Techno-Politics of Cooling in Bahrain",
-   "url": "https://doi.org/10.14506/ca41.4.12",
-   "source": "Cultural Anthropology",
-   "date": "2026-11-18",
+   "title": "Shining Light on the Brown Grove Community",
+   "url": "https://doi.org/10.1086/743556",
+   "source": "Current Anthropology",
+   "date": "2026-12-01",
    "authors": [
-    "Marwa Koheji"
+    "Julia Ashworth"
    ],
    "affiliation": "",
    "direction": "",
@@ -2776,7 +3156,7 @@
    "verified": true,
    "evidence": [],
    "extra": {
-    "summary": "<jats:p>The proliferation of air-conditioning in Bahrain is not a neutral response to high temperatures but the outcome of an electric gird marked by what I call infrastructural excess: a socio-technical configuration locked into continuous growth. This configuration emerged from a colonial project that prioritized the provision of abundant air-conditioning in the service of white comfort and interests. Following independence, it became folded into a broader project of state legitimacy, setting in motion a cycle of grid expansion. Multiple actors drive this cycle. Responding to public demands, the state has turned uninterrupted and cheap cooling into a cornerstone of political consent. Engineers propel electrical expansion by inflating and embedding cooling expectations into grid planning, while residents, acting even beyond state authority, push the grid’s boundaries in pursuit of thermal comfort. By framing infrastructural excess as historical and ethnographic, this article offers insights into the planetary crisis of infinite growth.</jats:p>",
+    "summary": "",
     "lang": "en",
     "source_theme": "国外理论前沿",
     "via": "crossref"
@@ -2784,12 +3164,14 @@
   },
   {
    "kind": "paper",
-   "title": "Authenticity From Below",
-   "url": "https://doi.org/10.14506/ca41.4.13",
-   "source": "Cultural Anthropology",
-   "date": "2026-11-18",
+   "title": "Fishing with Firelight",
+   "url": "https://doi.org/10.1086/743590",
+   "source": "Current Anthropology",
+   "date": "2026-12-01",
    "authors": [
-    "Ikaika Ramones"
+    "Nathaniel J. Dominy",
+    "Smithy Clark",
+    "Catherine Hobaiter"
    ],
    "affiliation": "",
    "direction": "",
@@ -2797,7 +3179,7 @@
    "verified": true,
    "evidence": [],
    "extra": {
-    "summary": "<jats:p>Authenticity is a pressing issue for any group attempting to maintain distinctiveness in contexts of change, domination, or assimilation. For Indigenous communities in particular, authenticity carries the colonial mantle of codifying what constitutes legitimate “tradition,” leading scholars to instead reject the concept. However, authenticity constitutes an urgent question on the ground. This article argues for radically re-engaging authenticity from below. Focusing on social institutions of chieftainship and mana in a Native Hawaiian royal estate organization, this article examines how actors exercised a restrained recognition of authentic continuity alongside constrained criticisms of ruptured inauthenticity. In a broader shared field, actors identified and operationalized other loci of undisputed authenticity. Directly confronting authenticity, I offer the “ethnographic gift of ambiguity,” locating actors’ ease in holding in/authenticity as each acted on the other in a dynamic unity, at once including both itself and its opposite, and mediated by practice. Authenticity is itself an Indigenous form of discernment and action, recalibrated as a practice of maintained ambiguity.</jats:p>",
+    "summary": "",
     "lang": "en",
     "source_theme": "国外理论前沿",
     "via": "crossref"
@@ -2805,12 +3187,12 @@
   },
   {
    "kind": "paper",
-   "title": "The Cacophony of Everyday Life in a JJ Colony in Delhi: A Sonic Ethnography of the City",
-   "url": "https://doi.org/10.14506/ca41.4.04",
-   "source": "Cultural Anthropology",
-   "date": "2026-11-18",
+   "title": "Shining Light on the Brown Grove Community",
+   "url": "https://doi.org/10.1086/743556",
+   "source": "Current Anthropology",
+   "date": "2026-12-01",
    "authors": [
-    "Rashmi Kumar"
+    "Julia Ashworth"
    ],
    "affiliation": "",
    "direction": "",
@@ -2818,7 +3200,7 @@
    "verified": true,
    "evidence": [],
    "extra": {
-    "summary": "<jats:p>This piece draws on ethnographic engagement in a lower-income neighborhood, Jhuggi Jhopri (JJ) Colonies in Uttam Nagar, West Delhi, to examine the sensorial and intersectional experiences of caste, class, and gender in urban life. Despite their varied categorizations, JJ Colonies are persistently marked as “low-class,” unsafe, and socially marginal. Grounded in lived experience and fieldwork, the essay analyzes how women in these spaces are stigmatized as “loud” or hyper-visible, while simultaneously navigating conditions of structural marginality. Focusing on clustered housing, the work explores how dense spatial arrangements produce heightened sensorial environments—noise, proximity, and constant visibility—that blur boundaries between public and private space. These conditions shape gendered negotiations of mobility, respectability, and surveillance within the framework of Brahmanical patriarchy and middle-class modernity. By foregrounding everyday interactions, gossip, and sociality, the essay demonstrates how sensorial life structures self-presentation, social relations, and ethical norms, offering a grounded account of urban marginality and embodied experience.</jats:p>",
+    "summary": "",
     "lang": "en",
     "source_theme": "国外理论前沿",
     "via": "crossref"
@@ -2826,20 +3208,21 @@
   },
   {
    "kind": "paper",
-   "title": "Anatomically, the Heart Is Always Incorrect",
-   "url": "https://doi.org/10.14506/ca41.4.05",
-   "source": "Cultural Anthropology",
-   "date": "2026-11-18",
+   "title": "You never hope alone: The relational grounds of hope and despair",
+   "url": "https://doi.org/10.1177/14634996261505773",
+   "source": "Anthropological Theory",
+   "date": "2026-12-05",
    "authors": [
-    "Mariangela Mihai"
+    "Julian Sommerschuh",
+    "Michael Schnegg"
    ],
-   "affiliation": "",
+   "affiliation": "Universität Hamburg",
    "direction": "",
    "guangxi_related": false,
    "verified": true,
    "evidence": [],
    "extra": {
-    "summary": "<jats:p>Anatomically, the Heart Is Always Incorrect is an excerpt from When Tyranny Follows You Home, an autoethnographic multimodal exhibition that maps my family’s intergenerational resistance to communist tyranny and fascism in Romania as a microcosm for understanding the importance of “the Balkans” in shaping contemporary global geopolitical crises. When Tyranny Follows You Home is curated around mundane objects and dreams—a cassette tape, a wooden chair, a rusted hammer, a pack of chewing gum, a black-and-white TV, a 1950s postcard from Tel Aviv, my great-grandfather’s copper ring, his loving letters from both world wars, and notifications of fake investigations sent to us all. These objects, their affects, their traces and profound absences are the phantom limbs of Roma, Jewish, and nameless ancestors—whose dreams I dream; whose dreams will save me. More than a mere archive or record, Sofia’s voice is a crack in time and space: Lean with me against this doorframe between worlds to listen to her song.</jats:p>",
+    "summary": "<jats:p>Why are some people more hopeful than others? Structuralist approaches suggest that constraining circumstances block hope. Practice theories insist that hope remains possible under conditions of entrapment. Adopting the latter perspective, we ask what constitutes practices of hope and what enables people to sustain them. Drawing on ethnography and phenomenology, we conceptualise hope as involving acts of perseverance and reorientation. Perseverance loosens the grip of disappointment, reopening pathways towards a desired outcome. If this proves unsuccessful, reorientation moves beyond the original goal by imagining and orienting towards alternative futures. Both movements are socially scaffolded: social relations provide reasons and resources to resist despair, whereas loneliness stifles hope. Methodologically, we propose a phenomenological comparison in which philosophical concepts and multiple ethnographic cases interrogate one another. Empirically, we develop our argument on the basis of long-term research in Kenya and Namibia, and demonstrate its broader relevance by re-examining well-known ethnographic accounts of hope and despair from Yap, Fiji, and the United States.</jats:p>",
     "lang": "en",
     "source_theme": "国外理论前沿",
     "via": "crossref"
@@ -2847,20 +3230,21 @@
   },
   {
    "kind": "paper",
-   "title": "State of Injury: Colonial Sin and the Syrian Age of Persecution",
-   "url": "https://doi.org/10.14506/ca41.4.11",
-   "source": "Cultural Anthropology",
-   "date": "2026-11-18",
+   "title": "You never hope alone: The relational grounds of hope and despair",
+   "url": "https://doi.org/10.1177/14634996261505773",
+   "source": "Anthropological Theory",
+   "date": "2026-12-05",
    "authors": [
-    "Aamer Ibraheem"
+    "Julian Sommerschuh",
+    "Michael Schnegg"
    ],
-   "affiliation": "",
+   "affiliation": "Universität Hamburg",
    "direction": "",
    "guangxi_related": false,
    "verified": true,
    "evidence": [],
    "extra": {
-    "summary": "<jats:p>This article reads recent episodes of violence across southern Syria following the collapse of the authoritarian Assad regime, which ruled from 1970 to 2024. It traces the emergence of a “state of injury,” a form of political order shaped by the unmended wounds of Syria’s recent past. Within this order, the minoritarian mark “Druze” has come to signify not only religious difference but also a subject position burdened by the suspicion named “Israel.” This suspicion, which fuels political accusation and increasingly escalates into lethal retribution, has become a site through which the new Syrian state comes to operate in the same realm with Israeli colonial and aspiring imperial logics. To make this argument, the article turns to one genealogy that has proved critical to these logics: the so-called Druze Question as it has taken form across Palestine, Israel, and Syria. ملخص تتناول هذه المقالة المجازر الأخيرة في جنوب سوريا، في أعقاب انهيار نظام الأسد الاستبدادي الذي حكم البلاد من عام ١٩٧٠ إلى عام ٢٠٢٤. وتتتبّع المقالة نشوء ما يمكن تسميته بـ«الدولة الجريحة»، وهي شكل من أشكال النظام السياسي الذي تشكّل تحت وطأة جروح الماضي السوري القريب التي لم تلتئم. وفي ظل هذا النظام الجديد، لم تعد العلامة الأقلوية «الدرزية» تشير إلى الاختلاف الديني فحسب، بل أصبحت أيضًا موقعًا للذات مثقلًا بريبة تتجسّد في اسم «إسرائيل». وقد غدت هذه الريبة، التي تغذّي الاتهامات السياسية وتتصاعد على نحو متزايد إلى أعمال انتقامية قاتلة، حيّزًا تعمل من خلاله الدولة السورية الجديدة في المجال نفسه الذي يعمل ",
+    "summary": "<jats:p>Why are some people more hopeful than others? Structuralist approaches suggest that constraining circumstances block hope. Practice theories insist that hope remains possible under conditions of entrapment. Adopting the latter perspective, we ask what constitutes practices of hope and what enables people to sustain them. Drawing on ethnography and phenomenology, we conceptualise hope as involving acts of perseverance and reorientation. Perseverance loosens the grip of disappointment, reopening pathways towards a desired outcome. If this proves unsuccessful, reorientation moves beyond the original goal by imagining and orienting towards alternative futures. Both movements are socially scaffolded: social relations provide reasons and resources to resist despair, whereas loneliness stifles hope. Methodologically, we propose a phenomenological comparison in which philosophical concepts and multiple ethnographic cases interrogate one another. Empirically, we develop our argument on the basis of long-term research in Kenya and Namibia, and demonstrate its broader relevance by re-examining well-known ethnographic accounts of hope and despair from Yap, Fiji, and the United States.</jats:p>",
     "lang": "en",
     "source_theme": "国外理论前沿",
     "via": "crossref"
@@ -2868,21 +3252,22 @@
   },
   {
    "kind": "paper",
-   "title": "Feminist Soundwork in Anthropology",
-   "url": "https://doi.org/10.14506/ca41.4.01",
-   "source": "Cultural Anthropology",
-   "date": "2026-11-18",
+   "title": "What care takes: ripple affects and more‐than‐human politics in a conservation frontier",
+   "url": "https://doi.org/10.1111/1467-9655.70267",
+   "source": "Journal of the Royal Anthropological Institute",
+   "date": "2026-11-30",
    "authors": [
-    "Nat Nesvaderani",
-    "Emiko Stock"
+    "Liana Chua",
+    "Viola Schreer",
+    "Paul Thung"
    ],
-   "affiliation": "",
+   "affiliation": "University of Cambridge; Austrian Academy of Sciences; Planet Indonesia",
    "direction": "",
    "guangxi_related": false,
    "verified": true,
    "evidence": [],
    "extra": {
-    "summary": "<jats:p>In today’s media-saturated world, sound becomes a site of struggle where power shapes what is heard as reason and what is silenced as noise. This Colloquy draws from intersectional feminist scholarship, particularly concepts of feminist homework and soundwork, to reflect on a practice of care rooted in listening to what is unheard, inconvenient, or institutionally silenced. This practice is at once critical and utopian, guided by the work of contextual interpretation and by spontaneous bodily reactions to sound that seek and embrace pleasure. This feminist praxis is attuned to the margins: listening to acts of quiet refusal, overlooked personal histories, and news stories suppressed by ahistorical dominant narratives. Feminist Soundwork in Anthropology comprises a collection of five unique sound projects edited and produced by anthropologists who work with recordings, archival sounds, curated sounds, AI-manipulated sounds, and voice notes, among other (auto)ethnographic elements. Through the listening, recording, and editing of these sound projects, this Colloquy contributes to a multimodal methodology for media production. Abstrait Dans le monde contemporain saturé de médias, le son devient un terrain de rapports de force. Les pouvoirs façonnent ce qui est entendu comme légitime et ce qui est réduit au silence ou recalé au rang de bruit. Ce Colloquy s’appuie sur les travaux de recherches féministes et intersectionnelles, notamment les concepts de homework et de sound",
+    "summary": "<jats:p>In recent years, conservation has increasingly been framed as a ‘salvage’ frontier that – like resource, national, and other frontiers – drastically remakes territories, livelihoods, and socio‐legal systems. Our article builds on but also nuances this framing by highlighting the (often‐occluded) affective, moral, and relational dimensions of frontier‐making, specifically in the context of orangutan conservation. Drawing on research in different parts of Borneo, we conceptualize orangutan conservation as a frontier of care: a powerful, diffuse interventionist project that transforms not only territories and livelihoods but also local carescapes, atmospheres, and quotidian relations in the name of caring for one critically endangered species. Ethnographically exploring the question of what care takes, we show how imaginaries and practices of care‐for‐orangutans can generate coercive, dispossessive effects on the ground. Yet examining the workings of this conservation frontier from the inside also sheds light on its sheer fragility and contingency, and, importantly, emergent possibilities for different projects of care within frontier zones.</jats:p>",
     "lang": "en",
     "source_theme": "国外理论前沿",
     "via": "crossref"
@@ -2890,20 +3275,21 @@
   },
   {
    "kind": "paper",
-   "title": "Staging Survival",
-   "url": "https://doi.org/10.14506/ca41.4.09",
-   "source": "Cultural Anthropology",
-   "date": "2026-11-18",
+   "title": "Muskrats, beavers, crayfish: invasive species politics in practice",
+   "url": "https://doi.org/10.1111/1467-9655.70265",
+   "source": "Journal of the Royal Anthropological Institute",
+   "date": "2026-11-30",
    "authors": [
-    "Calynn Dowler"
+    "Oskar Verkaaik",
+    "Sam van der Lugt"
    ],
-   "affiliation": "",
+   "affiliation": "University of Amsterdam",
    "direction": "",
    "guangxi_related": false,
    "verified": true,
    "evidence": [],
    "extra": {
-    "summary": "<jats:p>This article explores emergent cosmologies of climate change in a predominantly Dalit Hindu community in the Sundarbans of West Bengal, India. In recent years, my interlocutors have begun to link changing weather patterns to human activity, often through reference to divine and demonic beings. This article considers how public performances generate such cosmological shifts. I argue that performance offers a key modality through which ecological cosmologies have been constituted in the Sundarbans historically and through which they are now transforming. This reflects performance’s world-making qualities, namely, its capacity to create more-than-human presence, evoke subjunctive realities, and transmit moral visions. I consider two performative genres: jatra, a form of open-air theater, and NGO performances addressing anthropogenic climate change. As boundaries between these performative genres have begun to erode, “climate change” has become a part of lived cosmologies, stimulating new reflections on human moral agency and responsibility. সংক্ষিপ্তসার এই প্রবন্ধটি ভারতের পশ্চিমবঙ্গের সুন্দরবনের একটি হিন্দু-সংখ্যাগুরু গ্রামে জলবায়ু পরিবর্তন সম্পর্কিত ধর্মীয় বিশ্বাসের নতুন আঙ্গিক নিয়ে আলোচনা করে। যারা আমার গবেষণায় অংশগ্রহণ করেছেন, তারা প্রধানত তফসিলি জাতি থেকে। সাম্প্রতিককালে সুন্দরবনের মানুষ পরিবর্তনশীল আবহাওয়ার ধরনকে মানুষের কার্যকলাপের সাথে যুক্ত করতে শুরু করেছেন, বিশেষ করে দৈব ও দানবীয় শক্তির উল্লেখের মাধ্যমে। এই প্রবন্ধে, আমি বোঝার চেষ্টা করি কীভাবে পাবলিক পার",
+    "summary": "<jats:p> Anthropological studies on invasive alien species emphasize the arbitrary categorization of species as either alien and invasive or native and endemic, regularly comparing how groups of humans are classified in similar terms. This article, however, flows from a fascination for difference rather than commonality. Focusing on muskrats, beavers, and crayfish in Dutch waters, we ask what categorization does to modes of co‐habiting with species in specific regions. Rather than exploring how scientists think about invasive alien species, we study how, in practice, groups of specialists make decisions about the life and death of other species, suggesting that a range of non‐trivial concerns are at play, including biodiversity loss as well as infrastructural and economic considerations. We propose that the classification of ‘invasive species’ shapes multispecies politics through the pathways it opens for dealing with problems related to different species. Specialists given the task of managing these problems are driven by both ideas solidified in classificatory language <jats:italic>and</jats:italic> a willingness to learn from nonhuman species – sometimes with the intention to kill them, sometimes to find ways of multispecies conviviality. </jats:p>",
     "lang": "en",
     "source_theme": "国外理论前沿",
     "via": "crossref"
@@ -2911,20 +3297,20 @@
   },
   {
    "kind": "paper",
-   "title": "Against Development Time: Idle Young Women in Kampala",
-   "url": "https://doi.org/10.14506/ca41.4.15",
-   "source": "Cultural Anthropology",
-   "date": "2026-11-18",
+   "title": "Enduring the Great Poison: pastoral timekeeping as ‘multispecies horology’ on the yak rangelands of Eastern Nepal",
+   "url": "https://doi.org/10.1111/1467-9655.70266",
+   "source": "Journal of the Royal Anthropological Institute",
+   "date": "2026-11-30",
    "authors": [
-    "Erin Moore"
+    "Alice Millington"
    ],
-   "affiliation": "",
+   "affiliation": "University of Oxford",
    "direction": "",
    "guangxi_related": false,
    "verified": true,
    "evidence": [],
    "extra": {
-    "summary": "<jats:p>This article brings the temporal practices of poor young women in Kampala, Uganda’s capital city, into dialogue with development discourses that authorized intervening in their lives by occupying their time. First, I offer the concept of development time to characterize a specific rhythm of worker-citizenship that rewards busyness as evidence of productivity while deferring capacity to understand productivity’s ends, or whether material conditions have improved. In the 2010s, keeping young women busy had become a major prerogative for the development industry, which advocated for girls’ vocational schooling as a strategy for controlling population growth. In Uganda, where there existed no opportunity for employment in the vocations for which young women were being trained, practitioners described their work as preventing young women from “idling.” Second, I repurpose idling to propose that young Kampala women passed their time in ways that refused development’s temporal disciplines. Ebifunze Ebiri Mu Kiwandiiko Kino Ekiwandiiko kino kyetegeregeza engeri abawala abankuseere gyebatambuzaamu obulamu mu kibuga kya Uganda ekikulu Kampala, era n’engeri gyeboogeraganyaamu n’ebitongole by’enkulaakulana okusobola okubayingiza mu budde ne mu nkola zaabyo. Okusookera ddala, nkozesezza omulamwa “Obudde mu kukulaakulana” okusobola okunnyonnyola omulaka ku miganyulo egiva mu kubeera n’ekyokukola buli kadde, ng’akabonero akalaga enkulaakulana n’okutegeera okugenda mu maaso, era n’ok",
+    "summary": "<jats:p> This article presents an analysis of timekeeping practices amongst a community of yak herders in Eastern Nepal, a demographic currently unrepresented in the anthropology of time. It details the hyperlocal ‘season’ of <jats:italic>dugchen</jats:italic> (Tibetan: ‘Great Poison’) as an exemplar of how time and the seasons are constructed in two highland villages within Nepal's Taplejung District. Here, a phenomenon of springtime ‘poisoning’ coincides with the annual disappearance of the Pleaides, the migration of the Himalayan Cuckoo, and the descent of powerful gods ( <jats:italic>Lha</jats:italic> ) to the underworld. The season of <jats:italic>dugchen</jats:italic> , which falls towards the division of astronomical spring, coincides with the scarcity phase in the local pastoral calendar – but could also point towards detectable physical toxins in the environment. Beyond the example of <jats:italic>dugchen</jats:italic> , I demonstrate how several species represent vital <jats:italic>time‐markers</jats:italic> by Himalayan pastoral communities, giving rise to a ‘multispecies horology’ of highland Nepal. Finally, by interrogating the figure of the ‘poisoner’ in <jats:italic>dugchen</jats:italic> narratives, I work to uncover the possible source of the season's eponymous <jats:italic>dug</jats:italic> (poison). </jats:p>",
     "lang": "en",
     "source_theme": "国外理论前沿",
     "via": "crossref"
@@ -2932,20 +3318,20 @@
   },
   {
    "kind": "paper",
-   "title": "The Pentacostal Calling and the Spirit of Capitalism: Economic Theology and the Work of God in Ghana",
-   "url": "https://doi.org/10.14506/ca41.4.14",
-   "source": "Cultural Anthropology",
-   "date": "2026-11-18",
+   "title": "The cow's lament: on speculation, scepticism, and silence in multispecies relations",
+   "url": "https://doi.org/10.1111/1467-9655.70269",
+   "source": "Journal of the Royal Anthropological Institute",
+   "date": "2026-11-30",
    "authors": [
-    "Bruno Reinhardt"
+    "Radhika Govindrajan"
    ],
-   "affiliation": "",
+   "affiliation": "Columbia University",
    "direction": "",
    "guangxi_related": false,
    "verified": true,
    "evidence": [],
    "extra": {
-    "summary": "<jats:p>In this article, I examine the relationship between value and virtue, utility and conviction, in global Pentecostalism through an economic-theological analysis of the calling to ministry. Max Weber’s classic analysis of Beruf (calling, vocation, profession) addressed the transvaluation of religious asceticism into a secular economic ethic at the dawn of modernity. Today, we observe a reverse process: the transvaluation of the “third spirit of capitalism” into a church labor ethic intended to be virtuous, eschatological, and professional. Based on ethnographic research at the seminary of a transnational denomination in Ghana, I show how this theological encompassment of the economic is driven by a specific notion of the calling: fluid, demystified, and associated with a pedagogy of desire.</jats:p>",
+    "summary": "<jats:p> This article asks what ethnography – as theory, method, and praxis – offers scholars who are interested in understanding the constitution and unfolding of more‐than‐human worlds. Ethnographic analysis of instances of ‘haunting’ involving humans and bovine ghosts in Himalayan India guides this inquiry. I trace how one particular instance of haunting simultaneously generates possibilities for fabulating new worlds, scepticism about nonhumans taking on supernatural form, and silence about the violence that some humans unleash on other humans. I argue that ethnography permits us to attend to how these three modes of attunement and action – speculation, scepticism, and silence – shape the political and ethical possibilities and perils of multispecies entanglements in everyday social worlds. Ultimately, I suggest, adopting the sensibility and politics of feminist ethnography allows scholars of multispecies relations to attend to the fabulation of new worlds while also remaining suspicious of romantic claims to alterity. Ethnography forces a reckoning with <jats:italic>situated</jats:italic> forms of inequality and oppression, a necessary precondition for working towards collective liberation from messy presents. </jats:p>",
     "lang": "en",
     "source_theme": "国外理论前沿",
     "via": "crossref"
@@ -2953,420 +3339,20 @@
   },
   {
    "kind": "paper",
-   "title": "Tuning In",
-   "url": "https://doi.org/10.14506/ca41.4.02",
-   "source": "Cultural Anthropology",
-   "date": "2026-11-18",
+   "title": "Why an ethnographer knows if a market is rigged: some notes on the difference between economic, regulatory, and ethnographic analyses of market fairness",
+   "url": "https://doi.org/10.1111/1467-9655.70270",
+   "source": "Journal of the Royal Anthropological Institute",
+   "date": "2026-11-30",
    "authors": [
-    "Laura Menchaca Ruiz"
+    "Daniel Scott Souleles"
    ],
-   "affiliation": "",
+   "affiliation": "Copenhagen Business School",
    "direction": "",
    "guangxi_related": false,
    "verified": true,
    "evidence": [],
    "extra": {
-    "summary": "<jats:p>Tuning In is a sound-based ethnographic work that examines the limits of dominant political, journalistic, and academic discourses through an embodied practice of listening. Grounded in intersectional feminist theory and sensory ethnography, the piece foregrounds “nonrational,” affective modes of knowing as critical resources for interpreting colonial violence and its reverberations across time and space. By juxtaposing historical and contemporary broadcast media, the work renders audible the longue durée of Palestinian dispossession while tracing resonances with racialized and borderland violences in other contexts. This sound montage collapses temporal distance and unsettles authoritative narratives that normalize injustice through abstraction and repetition. Tuning In invites listeners into a dialogic, sensorial “third space” where collective memory, affective recognition, and political awareness converge, opening possibilities for solidaristic engagement and forms of action. ملخص Tuning In هو عمل إثنوغرافي صوتي يستكشف محدودية الخطابات السياسية والإعلاميةوالأكاديمية المهيمنة من خلال ممارسة استماع وإنصات متجسّدة. يستند العمل إلى منطلقات النظرية النسوية التقاطعية والإثنوغرافيا الحسية في إبرازه لأهمية أنماط المعرفة العاطفية والوجدانية “غير العقلانية” باعتبارها مصادر للتفسير النقدي للعنف الاستعماري وانعكاساته عبر الزمان والمكان. يقدم العمل مضاهاة بين مواد بث إعلامية تاريخية ومعاصرة تتيح المجال لاستكشاف تجربة الاقتلاع الفلسطيني الطويلة بصيغة مسموعة، مع تتبع أصداء من تجا",
-    "lang": "en",
-    "source_theme": "国外理论前沿",
-    "via": "crossref"
-   }
-  },
-  {
-   "kind": "paper",
-   "title": "Stigma",
-   "url": "https://doi.org/10.14506/ca41.4.07",
-   "source": "Cultural Anthropology",
-   "date": "2026-11-18",
-   "authors": [
-    "Carlo Caduff"
-   ],
-   "affiliation": "",
-   "direction": "",
-   "guangxi_related": false,
-   "verified": true,
-   "evidence": [],
-   "extra": {
-    "summary": "<jats:p>This article offers a critical examination of the concept of stigma. I argue that it has become a foundational term in contemporary health research and policy, where it increasingly operates as a discursive black box. Far from being merely an object of analysis, stigma now functions as a discursive standard: it shapes the rules of knowledge production, reduces the risk of discursive dissonance, and facilitates collaboration across diverse communities of practice. While its interoperability offers many advantages, it also obscures the political stakes of social disruption, reframes stigmatization as a problem of information, and contributes to the silencing of the social. Drawing on original ethnographic fieldwork in India during the coronavirus pandemic, the article explores scenes of social tension, irritation, and harassment to illuminate what is erased when stigma is deployed as a technical term. Situated in pandemic Mumbai, the essay follows health-care workers as they move in and out of the hospital in an unprecedented time of death, disease, and an almost total disruption of everyday life.</jats:p>",
-    "lang": "en",
-    "source_theme": "国外理论前沿",
-    "via": "crossref"
-   }
-  },
-  {
-   "kind": "paper",
-   "title": "Positioned Extractive Worlds",
-   "url": "https://doi.org/10.14506/ca41.4.08",
-   "source": "Cultural Anthropology",
-   "date": "2026-11-18",
-   "authors": [
-    "Jesse Jonkman"
-   ],
-   "affiliation": "",
-   "direction": "",
-   "guangxi_related": false,
-   "verified": true,
-   "evidence": [],
-   "extra": {
-    "summary": "<jats:p>Ontology has become a popular conceptual tool to interrogate place-based struggles against mining. This article undertakes a somewhat different ethnography of extractivism, as it focuses on excavator mines that brought projects of more-than-human world-making in uneasy alliance with projects of mechanized extraction. In the Colombian Chocó, many Afro-Colombian landholders and artisanal miners saw illicit gold mining not as an invasive threat to existing worlds, but as an imperfect means to construct new worlds. Although outside experts criticized them for being unaware of or insensitive to the excavators’ destruction of their forest landscapes, chocoanos constantly uttered ecological reservations about mining, while holding these in productive tension with the deprivation of themselves and their lands. The article interprets extractive experiences in Chocó as emanating from “positioned,” as opposed to radical, worlds of difference, which testifies to the emplaced and dissimilar ontological positions that chocoanos occupied while corresponding with both predatory economies and more-than-human landscapes. Resumen La ontología se ha convertido en una herramienta conceptual popular para analizar las luchas territoriales contra la minería. Este artículo aborda una etnografía algo diferente del extractivismo, ya que se centra en las minas trabajadas con excavadoras, que crearon alianzas incómodas entre proyectos de construcción de mundos más-que-humanos y proyectos de extra",
-    "lang": "en",
-    "source_theme": "国外理论前沿",
-    "via": "crossref"
-   }
-  },
-  {
-   "kind": "paper",
-   "title": "An Economy of Retreat",
-   "url": "https://doi.org/10.14506/ca41.4.10",
-   "source": "Cultural Anthropology",
-   "date": "2026-11-18",
-   "authors": [
-    "Sarah Besky"
-   ],
-   "affiliation": "",
-   "direction": "",
-   "guangxi_related": false,
-   "verified": true,
-   "evidence": [],
-   "extra": {
-    "summary": "<jats:p>To stimulate rural development, the Indian state of West Bengal is promoting homestay tourism in the district of Kalimpong, on the state’s mountainous margins. This essay situates the homestay market within a broader late capitalist “economy of retreat.” The economy of retreat is an analytical framework for considering the re-valuation of domestic space amid interlinked agrarian, economic, and climate crises. As climate change upends rural livelihoods and threatens urban livability, domestic spaces have become renewed sites of political and economic potential. The economy of retreat entails a meeting of urban anxiety with agrarian precarity. This turns homes into environmentally and socially volatile spaces, but also into spaces of new speculative opportunity. Attention to this double movement permits scholars to trace the relationship between capitalism and climate change not in disaster or salvage accumulation but in the material and affective work of remaining in place.</jats:p>",
-    "lang": "en",
-    "source_theme": "国外理论前沿",
-    "via": "crossref"
-   }
-  },
-  {
-   "kind": "paper",
-   "title": "Academic Freedom and Feminist Soundwork",
-   "url": "https://doi.org/10.14506/ca41.4.03",
-   "source": "Cultural Anthropology",
-   "date": "2026-11-18",
-   "authors": [
-    "Nat Nesvaderani"
-   ],
-   "affiliation": "",
-   "direction": "",
-   "guangxi_related": false,
-   "verified": true,
-   "evidence": [],
-   "extra": {
-    "summary": "<jats:p>What can a focus on sound offer for listening to the global movements in solidarity with Palestine that unfolded on university campuses in April to June 2024? In Academic Freedom, feminist soundwork—encompassing both the critical analysis of and production of sound—is attuned to multi-cited, multivocal refusals of manufactured consent for imperial violence by listening to, recording, and editing sounds and experiences of academic freedom on university campuses. This choice to anonymize the voices of early-career scholars (using AI) tells of the fragility of speech and the fragility of the institutions attempting to suppress it. This project explores how practices of embodied listening and sound production contribute to intersectional feminist solidarities.</jats:p>",
-    "lang": "en",
-    "source_theme": "国外理论前沿",
-    "via": "crossref"
-   }
-  },
-  {
-   "kind": "paper",
-   "title": "Failing at Failing",
-   "url": "https://doi.org/10.14506/ca41.4.06",
-   "source": "Cultural Anthropology",
-   "date": "2026-11-18",
-   "authors": [
-    "Emiko Stock"
-   ],
-   "affiliation": "",
-   "direction": "",
-   "guangxi_related": false,
-   "verified": true,
-   "evidence": [],
-   "extra": {
-    "summary": "<jats:p>Failing at Failing brings together an essay and a soundwork to ask what becomes of feminist “homework” under the fractured temporalities of contemporary academic life. Moving between Cairo and Phnom Penh, I trace how serial relocations—propelled by precarity, institutional demands, and shifting migration regimes—rework “home” into a multi-sited, uneasy condition rather than a stable ground. The soundwork does not illustrate the text so much as it works through immersion. Composed of voice messages, urban ambiences, and translational off-keys, it practices “listening with a feminist ear,” to use the terms of Sara Ahmed and Pavitra Sundar: an attunement to the quiet, the partial, and the unsayable. Failure thus emerges as a condition saturating relations of work, care, and belonging. Together, essay and sound hold failure not as breakdown, but as the very texture and tempo of dislocated academic lives now.</jats:p>",
-    "lang": "en",
-    "source_theme": "国外理论前沿",
-    "via": "crossref"
-   }
-  },
-  {
-   "kind": "paper",
-   "title": "Powering Comfort: Electricity and the Techno-Politics of Cooling in Bahrain",
-   "url": "https://doi.org/10.14506/ca41.4.12",
-   "source": "Cultural Anthropology",
-   "date": "2026-11-18",
-   "authors": [
-    "Marwa Koheji"
-   ],
-   "affiliation": "",
-   "direction": "",
-   "guangxi_related": false,
-   "verified": true,
-   "evidence": [],
-   "extra": {
-    "summary": "<jats:p>The proliferation of air-conditioning in Bahrain is not a neutral response to high temperatures but the outcome of an electric gird marked by what I call infrastructural excess: a socio-technical configuration locked into continuous growth. This configuration emerged from a colonial project that prioritized the provision of abundant air-conditioning in the service of white comfort and interests. Following independence, it became folded into a broader project of state legitimacy, setting in motion a cycle of grid expansion. Multiple actors drive this cycle. Responding to public demands, the state has turned uninterrupted and cheap cooling into a cornerstone of political consent. Engineers propel electrical expansion by inflating and embedding cooling expectations into grid planning, while residents, acting even beyond state authority, push the grid’s boundaries in pursuit of thermal comfort. By framing infrastructural excess as historical and ethnographic, this article offers insights into the planetary crisis of infinite growth.</jats:p>",
-    "lang": "en",
-    "source_theme": "国外理论前沿",
-    "via": "crossref"
-   }
-  },
-  {
-   "kind": "paper",
-   "title": "Authenticity From Below",
-   "url": "https://doi.org/10.14506/ca41.4.13",
-   "source": "Cultural Anthropology",
-   "date": "2026-11-18",
-   "authors": [
-    "Ikaika Ramones"
-   ],
-   "affiliation": "",
-   "direction": "",
-   "guangxi_related": false,
-   "verified": true,
-   "evidence": [],
-   "extra": {
-    "summary": "<jats:p>Authenticity is a pressing issue for any group attempting to maintain distinctiveness in contexts of change, domination, or assimilation. For Indigenous communities in particular, authenticity carries the colonial mantle of codifying what constitutes legitimate “tradition,” leading scholars to instead reject the concept. However, authenticity constitutes an urgent question on the ground. This article argues for radically re-engaging authenticity from below. Focusing on social institutions of chieftainship and mana in a Native Hawaiian royal estate organization, this article examines how actors exercised a restrained recognition of authentic continuity alongside constrained criticisms of ruptured inauthenticity. In a broader shared field, actors identified and operationalized other loci of undisputed authenticity. Directly confronting authenticity, I offer the “ethnographic gift of ambiguity,” locating actors’ ease in holding in/authenticity as each acted on the other in a dynamic unity, at once including both itself and its opposite, and mediated by practice. Authenticity is itself an Indigenous form of discernment and action, recalibrated as a practice of maintained ambiguity.</jats:p>",
-    "lang": "en",
-    "source_theme": "国外理论前沿",
-    "via": "crossref"
-   }
-  },
-  {
-   "kind": "paper",
-   "title": "The Cacophony of Everyday Life in a JJ Colony in Delhi: A Sonic Ethnography of the City",
-   "url": "https://doi.org/10.14506/ca41.4.04",
-   "source": "Cultural Anthropology",
-   "date": "2026-11-18",
-   "authors": [
-    "Rashmi Kumar"
-   ],
-   "affiliation": "",
-   "direction": "",
-   "guangxi_related": false,
-   "verified": true,
-   "evidence": [],
-   "extra": {
-    "summary": "<jats:p>This piece draws on ethnographic engagement in a lower-income neighborhood, Jhuggi Jhopri (JJ) Colonies in Uttam Nagar, West Delhi, to examine the sensorial and intersectional experiences of caste, class, and gender in urban life. Despite their varied categorizations, JJ Colonies are persistently marked as “low-class,” unsafe, and socially marginal. Grounded in lived experience and fieldwork, the essay analyzes how women in these spaces are stigmatized as “loud” or hyper-visible, while simultaneously navigating conditions of structural marginality. Focusing on clustered housing, the work explores how dense spatial arrangements produce heightened sensorial environments—noise, proximity, and constant visibility—that blur boundaries between public and private space. These conditions shape gendered negotiations of mobility, respectability, and surveillance within the framework of Brahmanical patriarchy and middle-class modernity. By foregrounding everyday interactions, gossip, and sociality, the essay demonstrates how sensorial life structures self-presentation, social relations, and ethical norms, offering a grounded account of urban marginality and embodied experience.</jats:p>",
-    "lang": "en",
-    "source_theme": "国外理论前沿",
-    "via": "crossref"
-   }
-  },
-  {
-   "kind": "paper",
-   "title": "Anatomically, the Heart Is Always Incorrect",
-   "url": "https://doi.org/10.14506/ca41.4.05",
-   "source": "Cultural Anthropology",
-   "date": "2026-11-18",
-   "authors": [
-    "Mariangela Mihai"
-   ],
-   "affiliation": "",
-   "direction": "",
-   "guangxi_related": false,
-   "verified": true,
-   "evidence": [],
-   "extra": {
-    "summary": "<jats:p>Anatomically, the Heart Is Always Incorrect is an excerpt from When Tyranny Follows You Home, an autoethnographic multimodal exhibition that maps my family’s intergenerational resistance to communist tyranny and fascism in Romania as a microcosm for understanding the importance of “the Balkans” in shaping contemporary global geopolitical crises. When Tyranny Follows You Home is curated around mundane objects and dreams—a cassette tape, a wooden chair, a rusted hammer, a pack of chewing gum, a black-and-white TV, a 1950s postcard from Tel Aviv, my great-grandfather’s copper ring, his loving letters from both world wars, and notifications of fake investigations sent to us all. These objects, their affects, their traces and profound absences are the phantom limbs of Roma, Jewish, and nameless ancestors—whose dreams I dream; whose dreams will save me. More than a mere archive or record, Sofia’s voice is a crack in time and space: Lean with me against this doorframe between worlds to listen to her song.</jats:p>",
-    "lang": "en",
-    "source_theme": "国外理论前沿",
-    "via": "crossref"
-   }
-  },
-  {
-   "kind": "paper",
-   "title": "State of Injury: Colonial Sin and the Syrian Age of Persecution",
-   "url": "https://doi.org/10.14506/ca41.4.11",
-   "source": "Cultural Anthropology",
-   "date": "2026-11-18",
-   "authors": [
-    "Aamer Ibraheem"
-   ],
-   "affiliation": "",
-   "direction": "",
-   "guangxi_related": false,
-   "verified": true,
-   "evidence": [],
-   "extra": {
-    "summary": "<jats:p>This article reads recent episodes of violence across southern Syria following the collapse of the authoritarian Assad regime, which ruled from 1970 to 2024. It traces the emergence of a “state of injury,” a form of political order shaped by the unmended wounds of Syria’s recent past. Within this order, the minoritarian mark “Druze” has come to signify not only religious difference but also a subject position burdened by the suspicion named “Israel.” This suspicion, which fuels political accusation and increasingly escalates into lethal retribution, has become a site through which the new Syrian state comes to operate in the same realm with Israeli colonial and aspiring imperial logics. To make this argument, the article turns to one genealogy that has proved critical to these logics: the so-called Druze Question as it has taken form across Palestine, Israel, and Syria. ملخص تتناول هذه المقالة المجازر الأخيرة في جنوب سوريا، في أعقاب انهيار نظام الأسد الاستبدادي الذي حكم البلاد من عام ١٩٧٠ إلى عام ٢٠٢٤. وتتتبّع المقالة نشوء ما يمكن تسميته بـ«الدولة الجريحة»، وهي شكل من أشكال النظام السياسي الذي تشكّل تحت وطأة جروح الماضي السوري القريب التي لم تلتئم. وفي ظل هذا النظام الجديد، لم تعد العلامة الأقلوية «الدرزية» تشير إلى الاختلاف الديني فحسب، بل أصبحت أيضًا موقعًا للذات مثقلًا بريبة تتجسّد في اسم «إسرائيل». وقد غدت هذه الريبة، التي تغذّي الاتهامات السياسية وتتصاعد على نحو متزايد إلى أعمال انتقامية قاتلة، حيّزًا تعمل من خلاله الدولة السورية الجديدة في المجال نفسه الذي يعمل ",
-    "lang": "en",
-    "source_theme": "国外理论前沿",
-    "via": "crossref"
-   }
-  },
-  {
-   "kind": "paper",
-   "title": "Feminist Soundwork in Anthropology",
-   "url": "https://doi.org/10.14506/ca41.4.01",
-   "source": "Cultural Anthropology",
-   "date": "2026-11-18",
-   "authors": [
-    "Nat Nesvaderani",
-    "Emiko Stock"
-   ],
-   "affiliation": "",
-   "direction": "",
-   "guangxi_related": false,
-   "verified": true,
-   "evidence": [],
-   "extra": {
-    "summary": "<jats:p>In today’s media-saturated world, sound becomes a site of struggle where power shapes what is heard as reason and what is silenced as noise. This Colloquy draws from intersectional feminist scholarship, particularly concepts of feminist homework and soundwork, to reflect on a practice of care rooted in listening to what is unheard, inconvenient, or institutionally silenced. This practice is at once critical and utopian, guided by the work of contextual interpretation and by spontaneous bodily reactions to sound that seek and embrace pleasure. This feminist praxis is attuned to the margins: listening to acts of quiet refusal, overlooked personal histories, and news stories suppressed by ahistorical dominant narratives. Feminist Soundwork in Anthropology comprises a collection of five unique sound projects edited and produced by anthropologists who work with recordings, archival sounds, curated sounds, AI-manipulated sounds, and voice notes, among other (auto)ethnographic elements. Through the listening, recording, and editing of these sound projects, this Colloquy contributes to a multimodal methodology for media production. Abstrait Dans le monde contemporain saturé de médias, le son devient un terrain de rapports de force. Les pouvoirs façonnent ce qui est entendu comme légitime et ce qui est réduit au silence ou recalé au rang de bruit. Ce Colloquy s’appuie sur les travaux de recherches féministes et intersectionnelles, notamment les concepts de homework et de sound",
-    "lang": "en",
-    "source_theme": "国外理论前沿",
-    "via": "crossref"
-   }
-  },
-  {
-   "kind": "paper",
-   "title": "Staging Survival",
-   "url": "https://doi.org/10.14506/ca41.4.09",
-   "source": "Cultural Anthropology",
-   "date": "2026-11-18",
-   "authors": [
-    "Calynn Dowler"
-   ],
-   "affiliation": "",
-   "direction": "",
-   "guangxi_related": false,
-   "verified": true,
-   "evidence": [],
-   "extra": {
-    "summary": "<jats:p>This article explores emergent cosmologies of climate change in a predominantly Dalit Hindu community in the Sundarbans of West Bengal, India. In recent years, my interlocutors have begun to link changing weather patterns to human activity, often through reference to divine and demonic beings. This article considers how public performances generate such cosmological shifts. I argue that performance offers a key modality through which ecological cosmologies have been constituted in the Sundarbans historically and through which they are now transforming. This reflects performance’s world-making qualities, namely, its capacity to create more-than-human presence, evoke subjunctive realities, and transmit moral visions. I consider two performative genres: jatra, a form of open-air theater, and NGO performances addressing anthropogenic climate change. As boundaries between these performative genres have begun to erode, “climate change” has become a part of lived cosmologies, stimulating new reflections on human moral agency and responsibility. সংক্ষিপ্তসার এই প্রবন্ধটি ভারতের পশ্চিমবঙ্গের সুন্দরবনের একটি হিন্দু-সংখ্যাগুরু গ্রামে জলবায়ু পরিবর্তন সম্পর্কিত ধর্মীয় বিশ্বাসের নতুন আঙ্গিক নিয়ে আলোচনা করে। যারা আমার গবেষণায় অংশগ্রহণ করেছেন, তারা প্রধানত তফসিলি জাতি থেকে। সাম্প্রতিককালে সুন্দরবনের মানুষ পরিবর্তনশীল আবহাওয়ার ধরনকে মানুষের কার্যকলাপের সাথে যুক্ত করতে শুরু করেছেন, বিশেষ করে দৈব ও দানবীয় শক্তির উল্লেখের মাধ্যমে। এই প্রবন্ধে, আমি বোঝার চেষ্টা করি কীভাবে পাবলিক পার",
-    "lang": "en",
-    "source_theme": "国外理论前沿",
-    "via": "crossref"
-   }
-  },
-  {
-   "kind": "paper",
-   "title": "Against Development Time: Idle Young Women in Kampala",
-   "url": "https://doi.org/10.14506/ca41.4.15",
-   "source": "Cultural Anthropology",
-   "date": "2026-11-18",
-   "authors": [
-    "Erin Moore"
-   ],
-   "affiliation": "",
-   "direction": "",
-   "guangxi_related": false,
-   "verified": true,
-   "evidence": [],
-   "extra": {
-    "summary": "<jats:p>This article brings the temporal practices of poor young women in Kampala, Uganda’s capital city, into dialogue with development discourses that authorized intervening in their lives by occupying their time. First, I offer the concept of development time to characterize a specific rhythm of worker-citizenship that rewards busyness as evidence of productivity while deferring capacity to understand productivity’s ends, or whether material conditions have improved. In the 2010s, keeping young women busy had become a major prerogative for the development industry, which advocated for girls’ vocational schooling as a strategy for controlling population growth. In Uganda, where there existed no opportunity for employment in the vocations for which young women were being trained, practitioners described their work as preventing young women from “idling.” Second, I repurpose idling to propose that young Kampala women passed their time in ways that refused development’s temporal disciplines. Ebifunze Ebiri Mu Kiwandiiko Kino Ekiwandiiko kino kyetegeregeza engeri abawala abankuseere gyebatambuzaamu obulamu mu kibuga kya Uganda ekikulu Kampala, era n’engeri gyeboogeraganyaamu n’ebitongole by’enkulaakulana okusobola okubayingiza mu budde ne mu nkola zaabyo. Okusookera ddala, nkozesezza omulamwa “Obudde mu kukulaakulana” okusobola okunnyonnyola omulaka ku miganyulo egiva mu kubeera n’ekyokukola buli kadde, ng’akabonero akalaga enkulaakulana n’okutegeera okugenda mu maaso, era n’ok",
-    "lang": "en",
-    "source_theme": "国外理论前沿",
-    "via": "crossref"
-   }
-  },
-  {
-   "kind": "paper",
-   "title": "The Pentacostal Calling and the Spirit of Capitalism: Economic Theology and the Work of God in Ghana",
-   "url": "https://doi.org/10.14506/ca41.4.14",
-   "source": "Cultural Anthropology",
-   "date": "2026-11-18",
-   "authors": [
-    "Bruno Reinhardt"
-   ],
-   "affiliation": "",
-   "direction": "",
-   "guangxi_related": false,
-   "verified": true,
-   "evidence": [],
-   "extra": {
-    "summary": "<jats:p>In this article, I examine the relationship between value and virtue, utility and conviction, in global Pentecostalism through an economic-theological analysis of the calling to ministry. Max Weber’s classic analysis of Beruf (calling, vocation, profession) addressed the transvaluation of religious asceticism into a secular economic ethic at the dawn of modernity. Today, we observe a reverse process: the transvaluation of the “third spirit of capitalism” into a church labor ethic intended to be virtuous, eschatological, and professional. Based on ethnographic research at the seminary of a transnational denomination in Ghana, I show how this theological encompassment of the economic is driven by a specific notion of the calling: fluid, demystified, and associated with a pedagogy of desire.</jats:p>",
-    "lang": "en",
-    "source_theme": "国外理论前沿",
-    "via": "crossref"
-   }
-  },
-  {
-   "kind": "paper",
-   "title": "Tuning In",
-   "url": "https://doi.org/10.14506/ca41.4.02",
-   "source": "Cultural Anthropology",
-   "date": "2026-11-18",
-   "authors": [
-    "Laura Menchaca Ruiz"
-   ],
-   "affiliation": "",
-   "direction": "",
-   "guangxi_related": false,
-   "verified": true,
-   "evidence": [],
-   "extra": {
-    "summary": "<jats:p>Tuning In is a sound-based ethnographic work that examines the limits of dominant political, journalistic, and academic discourses through an embodied practice of listening. Grounded in intersectional feminist theory and sensory ethnography, the piece foregrounds “nonrational,” affective modes of knowing as critical resources for interpreting colonial violence and its reverberations across time and space. By juxtaposing historical and contemporary broadcast media, the work renders audible the longue durée of Palestinian dispossession while tracing resonances with racialized and borderland violences in other contexts. This sound montage collapses temporal distance and unsettles authoritative narratives that normalize injustice through abstraction and repetition. Tuning In invites listeners into a dialogic, sensorial “third space” where collective memory, affective recognition, and political awareness converge, opening possibilities for solidaristic engagement and forms of action. ملخص Tuning In هو عمل إثنوغرافي صوتي يستكشف محدودية الخطابات السياسية والإعلاميةوالأكاديمية المهيمنة من خلال ممارسة استماع وإنصات متجسّدة. يستند العمل إلى منطلقات النظرية النسوية التقاطعية والإثنوغرافيا الحسية في إبرازه لأهمية أنماط المعرفة العاطفية والوجدانية “غير العقلانية” باعتبارها مصادر للتفسير النقدي للعنف الاستعماري وانعكاساته عبر الزمان والمكان. يقدم العمل مضاهاة بين مواد بث إعلامية تاريخية ومعاصرة تتيح المجال لاستكشاف تجربة الاقتلاع الفلسطيني الطويلة بصيغة مسموعة، مع تتبع أصداء من تجا",
-    "lang": "en",
-    "source_theme": "国外理论前沿",
-    "via": "crossref"
-   }
-  },
-  {
-   "kind": "paper",
-   "title": "Stigma",
-   "url": "https://doi.org/10.14506/ca41.4.07",
-   "source": "Cultural Anthropology",
-   "date": "2026-11-18",
-   "authors": [
-    "Carlo Caduff"
-   ],
-   "affiliation": "",
-   "direction": "",
-   "guangxi_related": false,
-   "verified": true,
-   "evidence": [],
-   "extra": {
-    "summary": "<jats:p>This article offers a critical examination of the concept of stigma. I argue that it has become a foundational term in contemporary health research and policy, where it increasingly operates as a discursive black box. Far from being merely an object of analysis, stigma now functions as a discursive standard: it shapes the rules of knowledge production, reduces the risk of discursive dissonance, and facilitates collaboration across diverse communities of practice. While its interoperability offers many advantages, it also obscures the political stakes of social disruption, reframes stigmatization as a problem of information, and contributes to the silencing of the social. Drawing on original ethnographic fieldwork in India during the coronavirus pandemic, the article explores scenes of social tension, irritation, and harassment to illuminate what is erased when stigma is deployed as a technical term. Situated in pandemic Mumbai, the essay follows health-care workers as they move in and out of the hospital in an unprecedented time of death, disease, and an almost total disruption of everyday life.</jats:p>",
-    "lang": "en",
-    "source_theme": "国外理论前沿",
-    "via": "crossref"
-   }
-  },
-  {
-   "kind": "paper",
-   "title": "Positioned Extractive Worlds",
-   "url": "https://doi.org/10.14506/ca41.4.08",
-   "source": "Cultural Anthropology",
-   "date": "2026-11-18",
-   "authors": [
-    "Jesse Jonkman"
-   ],
-   "affiliation": "",
-   "direction": "",
-   "guangxi_related": false,
-   "verified": true,
-   "evidence": [],
-   "extra": {
-    "summary": "<jats:p>Ontology has become a popular conceptual tool to interrogate place-based struggles against mining. This article undertakes a somewhat different ethnography of extractivism, as it focuses on excavator mines that brought projects of more-than-human world-making in uneasy alliance with projects of mechanized extraction. In the Colombian Chocó, many Afro-Colombian landholders and artisanal miners saw illicit gold mining not as an invasive threat to existing worlds, but as an imperfect means to construct new worlds. Although outside experts criticized them for being unaware of or insensitive to the excavators’ destruction of their forest landscapes, chocoanos constantly uttered ecological reservations about mining, while holding these in productive tension with the deprivation of themselves and their lands. The article interprets extractive experiences in Chocó as emanating from “positioned,” as opposed to radical, worlds of difference, which testifies to the emplaced and dissimilar ontological positions that chocoanos occupied while corresponding with both predatory economies and more-than-human landscapes. Resumen La ontología se ha convertido en una herramienta conceptual popular para analizar las luchas territoriales contra la minería. Este artículo aborda una etnografía algo diferente del extractivismo, ya que se centra en las minas trabajadas con excavadoras, que crearon alianzas incómodas entre proyectos de construcción de mundos más-que-humanos y proyectos de extra",
-    "lang": "en",
-    "source_theme": "国外理论前沿",
-    "via": "crossref"
-   }
-  },
-  {
-   "kind": "paper",
-   "title": "An Economy of Retreat",
-   "url": "https://doi.org/10.14506/ca41.4.10",
-   "source": "Cultural Anthropology",
-   "date": "2026-11-18",
-   "authors": [
-    "Sarah Besky"
-   ],
-   "affiliation": "",
-   "direction": "",
-   "guangxi_related": false,
-   "verified": true,
-   "evidence": [],
-   "extra": {
-    "summary": "<jats:p>To stimulate rural development, the Indian state of West Bengal is promoting homestay tourism in the district of Kalimpong, on the state’s mountainous margins. This essay situates the homestay market within a broader late capitalist “economy of retreat.” The economy of retreat is an analytical framework for considering the re-valuation of domestic space amid interlinked agrarian, economic, and climate crises. As climate change upends rural livelihoods and threatens urban livability, domestic spaces have become renewed sites of political and economic potential. The economy of retreat entails a meeting of urban anxiety with agrarian precarity. This turns homes into environmentally and socially volatile spaces, but also into spaces of new speculative opportunity. Attention to this double movement permits scholars to trace the relationship between capitalism and climate change not in disaster or salvage accumulation but in the material and affective work of remaining in place.</jats:p>",
-    "lang": "en",
-    "source_theme": "国外理论前沿",
-    "via": "crossref"
-   }
-  },
-  {
-   "kind": "paper",
-   "title": "Academic Freedom and Feminist Soundwork",
-   "url": "https://doi.org/10.14506/ca41.4.03",
-   "source": "Cultural Anthropology",
-   "date": "2026-11-18",
-   "authors": [
-    "Nat Nesvaderani"
-   ],
-   "affiliation": "",
-   "direction": "",
-   "guangxi_related": false,
-   "verified": true,
-   "evidence": [],
-   "extra": {
-    "summary": "<jats:p>What can a focus on sound offer for listening to the global movements in solidarity with Palestine that unfolded on university campuses in April to June 2024? In Academic Freedom, feminist soundwork—encompassing both the critical analysis of and production of sound—is attuned to multi-cited, multivocal refusals of manufactured consent for imperial violence by listening to, recording, and editing sounds and experiences of academic freedom on university campuses. This choice to anonymize the voices of early-career scholars (using AI) tells of the fragility of speech and the fragility of the institutions attempting to suppress it. This project explores how practices of embodied listening and sound production contribute to intersectional feminist solidarities.</jats:p>",
+    "summary": "<jats:p>The anthropology of finance has spent most of its time studying elite service workers, a group of people who work in geographically distributed professional networks, and whose daily activities often have dramatic and broadly distributed effects on economic and political life. Despite all of this, ethnographic work in the anthropology of finance has more than adapted to meet the challenge of studying this group of people. To illustrate this, I will offer my own work studying automated financial networks as a case study, and then explain how my ethnographic work fits into the larger anthropology of finance. Following this, I'll take an example from my own fieldwork, that of changes in the minimum ‘tick size’, or the minimum increment by which a financial instrument can change price, to illustrate how ethnographic work is able to cut through the many obfuscations that official, legal, and regulatory registers create about finance, and how such ethnographic works gets us to a sharper political/economic analysis of market function. I'll conclude by stressing how innovation in the anthropology of finance is continuous with the larger humanistic project of disciplinary anthropology, and provides yet another argument for the indispensable nature of anthropological research.</jats:p>",
     "lang": "en",
     "source_theme": "国外理论前沿",
     "via": "crossref"
@@ -3437,6 +3423,114 @@
   },
   {
    "kind": "paper",
+   "title": "What care takes: ripple affects and more‐than‐human politics in a conservation frontier",
+   "url": "https://doi.org/10.1111/1467-9655.70267",
+   "source": "Journal of the Royal Anthropological Institute",
+   "date": "2026-11-30",
+   "authors": [
+    "Liana Chua",
+    "Viola Schreer",
+    "Paul Thung"
+   ],
+   "affiliation": "University of Cambridge; Austrian Academy of Sciences; Planet Indonesia",
+   "direction": "",
+   "guangxi_related": false,
+   "verified": true,
+   "evidence": [],
+   "extra": {
+    "summary": "<jats:p>In recent years, conservation has increasingly been framed as a ‘salvage’ frontier that – like resource, national, and other frontiers – drastically remakes territories, livelihoods, and socio‐legal systems. Our article builds on but also nuances this framing by highlighting the (often‐occluded) affective, moral, and relational dimensions of frontier‐making, specifically in the context of orangutan conservation. Drawing on research in different parts of Borneo, we conceptualize orangutan conservation as a frontier of care: a powerful, diffuse interventionist project that transforms not only territories and livelihoods but also local carescapes, atmospheres, and quotidian relations in the name of caring for one critically endangered species. Ethnographically exploring the question of what care takes, we show how imaginaries and practices of care‐for‐orangutans can generate coercive, dispossessive effects on the ground. Yet examining the workings of this conservation frontier from the inside also sheds light on its sheer fragility and contingency, and, importantly, emergent possibilities for different projects of care within frontier zones.</jats:p>",
+    "lang": "en",
+    "source_theme": "国外理论前沿",
+    "via": "crossref"
+   }
+  },
+  {
+   "kind": "paper",
+   "title": "Muskrats, beavers, crayfish: invasive species politics in practice",
+   "url": "https://doi.org/10.1111/1467-9655.70265",
+   "source": "Journal of the Royal Anthropological Institute",
+   "date": "2026-11-30",
+   "authors": [
+    "Oskar Verkaaik",
+    "Sam van der Lugt"
+   ],
+   "affiliation": "University of Amsterdam",
+   "direction": "",
+   "guangxi_related": false,
+   "verified": true,
+   "evidence": [],
+   "extra": {
+    "summary": "<jats:p> Anthropological studies on invasive alien species emphasize the arbitrary categorization of species as either alien and invasive or native and endemic, regularly comparing how groups of humans are classified in similar terms. This article, however, flows from a fascination for difference rather than commonality. Focusing on muskrats, beavers, and crayfish in Dutch waters, we ask what categorization does to modes of co‐habiting with species in specific regions. Rather than exploring how scientists think about invasive alien species, we study how, in practice, groups of specialists make decisions about the life and death of other species, suggesting that a range of non‐trivial concerns are at play, including biodiversity loss as well as infrastructural and economic considerations. We propose that the classification of ‘invasive species’ shapes multispecies politics through the pathways it opens for dealing with problems related to different species. Specialists given the task of managing these problems are driven by both ideas solidified in classificatory language <jats:italic>and</jats:italic> a willingness to learn from nonhuman species – sometimes with the intention to kill them, sometimes to find ways of multispecies conviviality. </jats:p>",
+    "lang": "en",
+    "source_theme": "国外理论前沿",
+    "via": "crossref"
+   }
+  },
+  {
+   "kind": "paper",
+   "title": "Enduring the Great Poison: pastoral timekeeping as ‘multispecies horology’ on the yak rangelands of Eastern Nepal",
+   "url": "https://doi.org/10.1111/1467-9655.70266",
+   "source": "Journal of the Royal Anthropological Institute",
+   "date": "2026-11-30",
+   "authors": [
+    "Alice Millington"
+   ],
+   "affiliation": "University of Oxford",
+   "direction": "",
+   "guangxi_related": false,
+   "verified": true,
+   "evidence": [],
+   "extra": {
+    "summary": "<jats:p> This article presents an analysis of timekeeping practices amongst a community of yak herders in Eastern Nepal, a demographic currently unrepresented in the anthropology of time. It details the hyperlocal ‘season’ of <jats:italic>dugchen</jats:italic> (Tibetan: ‘Great Poison’) as an exemplar of how time and the seasons are constructed in two highland villages within Nepal's Taplejung District. Here, a phenomenon of springtime ‘poisoning’ coincides with the annual disappearance of the Pleaides, the migration of the Himalayan Cuckoo, and the descent of powerful gods ( <jats:italic>Lha</jats:italic> ) to the underworld. The season of <jats:italic>dugchen</jats:italic> , which falls towards the division of astronomical spring, coincides with the scarcity phase in the local pastoral calendar – but could also point towards detectable physical toxins in the environment. Beyond the example of <jats:italic>dugchen</jats:italic> , I demonstrate how several species represent vital <jats:italic>time‐markers</jats:italic> by Himalayan pastoral communities, giving rise to a ‘multispecies horology’ of highland Nepal. Finally, by interrogating the figure of the ‘poisoner’ in <jats:italic>dugchen</jats:italic> narratives, I work to uncover the possible source of the season's eponymous <jats:italic>dug</jats:italic> (poison). </jats:p>",
+    "lang": "en",
+    "source_theme": "国外理论前沿",
+    "via": "crossref"
+   }
+  },
+  {
+   "kind": "paper",
+   "title": "The cow's lament: on speculation, scepticism, and silence in multispecies relations",
+   "url": "https://doi.org/10.1111/1467-9655.70269",
+   "source": "Journal of the Royal Anthropological Institute",
+   "date": "2026-11-30",
+   "authors": [
+    "Radhika Govindrajan"
+   ],
+   "affiliation": "Columbia University",
+   "direction": "",
+   "guangxi_related": false,
+   "verified": true,
+   "evidence": [],
+   "extra": {
+    "summary": "<jats:p> This article asks what ethnography – as theory, method, and praxis – offers scholars who are interested in understanding the constitution and unfolding of more‐than‐human worlds. Ethnographic analysis of instances of ‘haunting’ involving humans and bovine ghosts in Himalayan India guides this inquiry. I trace how one particular instance of haunting simultaneously generates possibilities for fabulating new worlds, scepticism about nonhumans taking on supernatural form, and silence about the violence that some humans unleash on other humans. I argue that ethnography permits us to attend to how these three modes of attunement and action – speculation, scepticism, and silence – shape the political and ethical possibilities and perils of multispecies entanglements in everyday social worlds. Ultimately, I suggest, adopting the sensibility and politics of feminist ethnography allows scholars of multispecies relations to attend to the fabulation of new worlds while also remaining suspicious of romantic claims to alterity. Ethnography forces a reckoning with <jats:italic>situated</jats:italic> forms of inequality and oppression, a necessary precondition for working towards collective liberation from messy presents. </jats:p>",
+    "lang": "en",
+    "source_theme": "国外理论前沿",
+    "via": "crossref"
+   }
+  },
+  {
+   "kind": "paper",
+   "title": "Why an ethnographer knows if a market is rigged: some notes on the difference between economic, regulatory, and ethnographic analyses of market fairness",
+   "url": "https://doi.org/10.1111/1467-9655.70270",
+   "source": "Journal of the Royal Anthropological Institute",
+   "date": "2026-11-30",
+   "authors": [
+    "Daniel Scott Souleles"
+   ],
+   "affiliation": "Copenhagen Business School",
+   "direction": "",
+   "guangxi_related": false,
+   "verified": true,
+   "evidence": [],
+   "extra": {
+    "summary": "<jats:p>The anthropology of finance has spent most of its time studying elite service workers, a group of people who work in geographically distributed professional networks, and whose daily activities often have dramatic and broadly distributed effects on economic and political life. Despite all of this, ethnographic work in the anthropology of finance has more than adapted to meet the challenge of studying this group of people. To illustrate this, I will offer my own work studying automated financial networks as a case study, and then explain how my ethnographic work fits into the larger anthropology of finance. Following this, I'll take an example from my own fieldwork, that of changes in the minimum ‘tick size’, or the minimum increment by which a financial instrument can change price, to illustrate how ethnographic work is able to cut through the many obfuscations that official, legal, and regulatory registers create about finance, and how such ethnographic works gets us to a sharper political/economic analysis of market function. I'll conclude by stressing how innovation in the anthropology of finance is continuous with the larger humanistic project of disciplinary anthropology, and provides yet another argument for the indispensable nature of anthropological research.</jats:p>",
+    "lang": "en",
+    "source_theme": "国外理论前沿",
+    "via": "crossref"
+   }
+  },
+  {
+   "kind": "paper",
    "title": "Populist sense‐making: Peronism and agroecology in Argentina",
    "url": "https://doi.org/10.1111/1467-9655.70264",
    "source": "Journal of the Royal Anthropological Institute",
@@ -3500,20 +3594,20 @@
   },
   {
    "kind": "paper",
-   "title": "Localizing Twelver Shi‘i Clerical Authority in East and West Africa: Contrasting Prophetic and Academic Genealogies",
-   "url": "https://doi.org/10.1017/s0010417526100796",
+   "title": "The Sun Also Set: The Haifa Company and the Imperial Preference Trading Dispute in British Mandate Palestine, 1920–1932",
+   "url": "https://doi.org/10.1017/s0010417526100784",
    "source": "Comparative Studies in Society and History",
-   "date": "2026-11-20",
+   "date": "2026-11-30",
    "authors": [
-    "Mara A. Leichtman"
+    "Jamal Dillman-Hasso"
    ],
-   "affiliation": "Michigan State University",
+   "affiliation": "University of Michigan-Ann Arbor",
    "direction": "",
    "guangxi_related": false,
    "verified": true,
    "evidence": [],
    "extra": {
-    "summary": "<jats:title>Abstract</jats:title> <jats:p> How do Muslim leaders claim Islamic authority in different geographical contexts? This article presents comparative ethnographic case studies of Twelver Shi‘a in East and West Africa who take divergent approaches to following a dominant <jats:italic>marja‘</jats:italic> , a supreme religious-juridical authority. Efforts in Senegal to pave an indigenous Shi‘i path independent of traditional, geographically situated religious power structures are contrasted with Tanzanian links to Ayatollah Shirazi, who is outside the Shi‘i mainstream. In Muslim-majority Senegal, Institut Mozdahir International competes for followers with Sufi orders. In religiously mixed Tanzania, Ahl al-Bayt Centre works within the background of Muslim marginalization and situates its turn toward the Middle East within a colonial history of ethnic and racial tensions. In exploring the diverse nature of African religious authority, this article contrasts a homegrown Senegalese Shi‘ism that foregrounds familial claims to <jats:italic>Prophetic genealogy</jats:italic> with a Tanzanian <jats:italic>academic genealogy</jats:italic> built on intellectual networks to Islamic seminaries in Iran. In so doing, it contextualizes the spread of alternative religious interpretations of Shi‘i Islam within East and West African histories, shifts the Sunni-centric focus of scholarship on Islam in Africa toward an exploration of African Shi‘ism, and rethinks Sufi-Salafi debates about ",
+    "summary": "<jats:title>Abstract</jats:title> <jats:p>A relatively esoteric British/British-Palestinian dispute over the extension of “imperial preference” (imperial protectionist) trading rights was a key factor in escalating conflicts between British and Zionist interests in the Mandate for Palestine. When leaders of the Zionist Haifa Bay Development Company sought support from parts of the Colonial Office in the mid-1920s to extend tariff-free British and Commonwealth trade to Palestine, liberal and anti-imperialist Britons, Commonwealth leaders, and the Privy Council opposed them. Opponents of British Palestine’s inclusion in the commercial Empire eventually won, damaging the relationship between the Haifa Company and the British and Palestinian governments. This surprisingly vitriolic 1920s debate over Palestinian imperial preference produced a shift in British policy toward Palestine that predated the 1936–1939 Arab Revolt and involved commercial, diplomatic, and political actors from across the British Empire. Occurring while the Commonwealth’s Dominion governments were seeking to define the nature of their relationship to the United Kingdom, the conflict also served as an early assertion of Dominion independence from imperial interests.</jats:p>",
     "lang": "en",
     "source_theme": "国外理论前沿",
     "via": "crossref"
@@ -3521,106 +3615,20 @@
   },
   {
    "kind": "paper",
-   "title": "Subjects of Suspicion at the Imperial Crossroads: British Indians on the Russian Periphery",
-   "url": "https://doi.org/10.1017/s0010417526100760",
+   "title": "The Sun Also Set: The Haifa Company and the Imperial Preference Trading Dispute in British Mandate Palestine, 1920–1932",
+   "url": "https://doi.org/10.1017/s0010417526100784",
    "source": "Comparative Studies in Society and History",
-   "date": "2026-11-20",
+   "date": "2026-11-30",
    "authors": [
-    "Malika Zehni"
+    "Jamal Dillman-Hasso"
    ],
-   "affiliation": "The University of Hong Kong; Institute of Historical Research",
+   "affiliation": "University of Michigan-Ann Arbor",
    "direction": "",
    "guangxi_related": false,
    "verified": true,
    "evidence": [],
    "extra": {
-    "summary": "<jats:title>Abstract</jats:title> <jats:p> This article examines mobility along the Russo-British paper frontier between the 1880s and 1910s. Drawing on a transimperial archive of petitions, passports, and consular records, it traces how South Asians moved through a landscape governed by <jats:italic>kaghaz bazi</jats:italic> (paper game), a contest of moves and counter-moves under rules unevenly known and applied. Where the scholarship on documentary regimes has centered on Asian out-migration and on world wars as the decisive ruptures, this study follows commercial itinerancy within Asia in the decades before them. It turns on three paradoxes of the document: authorization that immobilized, recognition that excluded, and authentication that produced doubt. The cases of merchants like Haji Karim Bakhsh, required to mail his passport across a continent to keep it valid, Haji Muhammad Masoom, refused a visa across a counter in Kashgar, and Yusuf Muhammad, interrogated after a robbery, reveal a regulatory terrain fractured by jurisdiction. Despite mismatched institutional capacities, the British and Russian empires converged on a localized consensus rooted in doubt. Sovereignty at the margins relied on layered documentation and clerical discretion, turning the colonial border into a filter long before the modern passport regime was formalized. </jats:p>",
-    "lang": "en",
-    "source_theme": "国外理论前沿",
-    "via": "crossref"
-   }
-  },
-  {
-   "kind": "paper",
-   "title": "Localizing Twelver Shi‘i Clerical Authority in East and West Africa: Contrasting Prophetic and Academic Genealogies",
-   "url": "https://doi.org/10.1017/s0010417526100796",
-   "source": "Comparative Studies in Society and History",
-   "date": "2026-11-20",
-   "authors": [
-    "Mara A. Leichtman"
-   ],
-   "affiliation": "Michigan State University",
-   "direction": "",
-   "guangxi_related": false,
-   "verified": true,
-   "evidence": [],
-   "extra": {
-    "summary": "<jats:title>Abstract</jats:title> <jats:p> How do Muslim leaders claim Islamic authority in different geographical contexts? This article presents comparative ethnographic case studies of Twelver Shi‘a in East and West Africa who take divergent approaches to following a dominant <jats:italic>marja‘</jats:italic> , a supreme religious-juridical authority. Efforts in Senegal to pave an indigenous Shi‘i path independent of traditional, geographically situated religious power structures are contrasted with Tanzanian links to Ayatollah Shirazi, who is outside the Shi‘i mainstream. In Muslim-majority Senegal, Institut Mozdahir International competes for followers with Sufi orders. In religiously mixed Tanzania, Ahl al-Bayt Centre works within the background of Muslim marginalization and situates its turn toward the Middle East within a colonial history of ethnic and racial tensions. In exploring the diverse nature of African religious authority, this article contrasts a homegrown Senegalese Shi‘ism that foregrounds familial claims to <jats:italic>Prophetic genealogy</jats:italic> with a Tanzanian <jats:italic>academic genealogy</jats:italic> built on intellectual networks to Islamic seminaries in Iran. In so doing, it contextualizes the spread of alternative religious interpretations of Shi‘i Islam within East and West African histories, shifts the Sunni-centric focus of scholarship on Islam in Africa toward an exploration of African Shi‘ism, and rethinks Sufi-Salafi debates about ",
-    "lang": "en",
-    "source_theme": "国外理论前沿",
-    "via": "crossref"
-   }
-  },
-  {
-   "kind": "paper",
-   "title": "Subjects of Suspicion at the Imperial Crossroads: British Indians on the Russian Periphery",
-   "url": "https://doi.org/10.1017/s0010417526100760",
-   "source": "Comparative Studies in Society and History",
-   "date": "2026-11-20",
-   "authors": [
-    "Malika Zehni"
-   ],
-   "affiliation": "The University of Hong Kong; Institute of Historical Research",
-   "direction": "",
-   "guangxi_related": false,
-   "verified": true,
-   "evidence": [],
-   "extra": {
-    "summary": "<jats:title>Abstract</jats:title> <jats:p> This article examines mobility along the Russo-British paper frontier between the 1880s and 1910s. Drawing on a transimperial archive of petitions, passports, and consular records, it traces how South Asians moved through a landscape governed by <jats:italic>kaghaz bazi</jats:italic> (paper game), a contest of moves and counter-moves under rules unevenly known and applied. Where the scholarship on documentary regimes has centered on Asian out-migration and on world wars as the decisive ruptures, this study follows commercial itinerancy within Asia in the decades before them. It turns on three paradoxes of the document: authorization that immobilized, recognition that excluded, and authentication that produced doubt. The cases of merchants like Haji Karim Bakhsh, required to mail his passport across a continent to keep it valid, Haji Muhammad Masoom, refused a visa across a counter in Kashgar, and Yusuf Muhammad, interrogated after a robbery, reveal a regulatory terrain fractured by jurisdiction. Despite mismatched institutional capacities, the British and Russian empires converged on a localized consensus rooted in doubt. Sovereignty at the margins relied on layered documentation and clerical discretion, turning the colonial border into a filter long before the modern passport regime was formalized. </jats:p>",
-    "lang": "en",
-    "source_theme": "国外理论前沿",
-    "via": "crossref"
-   }
-  },
-  {
-   "kind": "paper",
-   "title": "Licensing the future: Petroleum regulation in a time of climate breakdown",
-   "url": "https://doi.org/10.1177/0308275x261507176",
-   "source": "Critique of Anthropology",
-   "date": "2026-11-17",
-   "authors": [
-    "Gisa Weszkalnys",
-    "William Otchere-Darko"
-   ],
-   "affiliation": "London School of Economics and Political Science (LSE)",
-   "direction": "",
-   "guangxi_related": false,
-   "verified": true,
-   "evidence": [],
-   "extra": {
-    "summary": "<jats:p>This article examines petroleum licensing in the United Kingdom as a regulatory practice through which fossil fuel futures are modified, perpetuated, and deferred in a time of accelerating climate breakdown. Amidst demands for an end to oil, the UK government’s support for oil and gas extraction has remained ambivalent. Situating licensing within longer histories of North Sea extraction, we trace how it works not merely as a technical or legal tool but as a moral and affective practice that mediates between competing orientations to energy, climate, and the public good. We show how recent attempts to align the regulatory goal to ‘maximise economic recovery’ with net zero policy rework, rather than abandon, a commitment to fossil fuel continuity. By foregrounding licensing as a site where speculative value, political and ethical obligations, and planetary habitability are negotiated and contested, we point to the urgent need to reimagine the moderated form of stewardship regulation affords.</jats:p>",
-    "lang": "en",
-    "source_theme": "国外理论前沿",
-    "via": "crossref"
-   }
-  },
-  {
-   "kind": "paper",
-   "title": "Licensing the future: Petroleum regulation in a time of climate breakdown",
-   "url": "https://doi.org/10.1177/0308275x261507176",
-   "source": "Critique of Anthropology",
-   "date": "2026-11-17",
-   "authors": [
-    "Gisa Weszkalnys",
-    "William Otchere-Darko"
-   ],
-   "affiliation": "London School of Economics and Political Science (LSE)",
-   "direction": "",
-   "guangxi_related": false,
-   "verified": true,
-   "evidence": [],
-   "extra": {
-    "summary": "<jats:p>This article examines petroleum licensing in the United Kingdom as a regulatory practice through which fossil fuel futures are modified, perpetuated, and deferred in a time of accelerating climate breakdown. Amidst demands for an end to oil, the UK government’s support for oil and gas extraction has remained ambivalent. Situating licensing within longer histories of North Sea extraction, we trace how it works not merely as a technical or legal tool but as a moral and affective practice that mediates between competing orientations to energy, climate, and the public good. We show how recent attempts to align the regulatory goal to ‘maximise economic recovery’ with net zero policy rework, rather than abandon, a commitment to fossil fuel continuity. By foregrounding licensing as a site where speculative value, political and ethical obligations, and planetary habitability are negotiated and contested, we point to the urgent need to reimagine the moderated form of stewardship regulation affords.</jats:p>",
+    "summary": "<jats:title>Abstract</jats:title> <jats:p>A relatively esoteric British/British-Palestinian dispute over the extension of “imperial preference” (imperial protectionist) trading rights was a key factor in escalating conflicts between British and Zionist interests in the Mandate for Palestine. When leaders of the Zionist Haifa Bay Development Company sought support from parts of the Colonial Office in the mid-1920s to extend tariff-free British and Commonwealth trade to Palestine, liberal and anti-imperialist Britons, Commonwealth leaders, and the Privy Council opposed them. Opponents of British Palestine’s inclusion in the commercial Empire eventually won, damaging the relationship between the Haifa Company and the British and Palestinian governments. This surprisingly vitriolic 1920s debate over Palestinian imperial preference produced a shift in British policy toward Palestine that predated the 1936–1939 Arab Revolt and involved commercial, diplomatic, and political actors from across the British Empire. Occurring while the Commonwealth’s Dominion governments were seeking to define the nature of their relationship to the United Kingdom, the conflict also served as an early assertion of Dominion independence from imperial interests.</jats:p>",
     "lang": "en",
     "source_theme": "国外理论前沿",
     "via": "crossref"
@@ -3649,27 +3657,6 @@
   },
   {
    "kind": "paper",
-   "title": "Industrialization and Assimilation: Understanding Ethnic Change in the Modern World By Elliot D.Green, Cambridge: Cambridge University Press, 2023. 279 pp. £80.00 (hbk). ISBN: 978‐1‐00‐926837‐0",
-   "url": "https://doi.org/10.1111/nana.70133",
-   "source": "Nations and Nationalism",
-   "date": "2026-11-20",
-   "authors": [
-    "Amanda Lea Robinson"
-   ],
-   "affiliation": "Ohio State University  Columbus Ohio USA",
-   "direction": "",
-   "guangxi_related": false,
-   "verified": true,
-   "evidence": [],
-   "extra": {
-    "summary": "",
-    "lang": "en",
-    "source_theme": "",
-    "via": "crossref"
-   }
-  },
-  {
-   "kind": "paper",
    "title": "1982 Before 1983: Breuilly, Armstrong and the Structuring of Nationalism Theory",
    "url": "https://doi.org/10.1111/nana.70143",
    "source": "Nations and Nationalism",
@@ -3684,27 +3671,6 @@
    "evidence": [],
    "extra": {
     "summary": "<jats:title>ABSTRACT</jats:title> <jats:p> This article revisits the intellectual formation of contemporary nationalism theory by questioning the historiographical centrality traditionally granted to 1983. While the publication of Anderson's <jats:italic>Imagined Communities</jats:italic> , Gellner's <jats:italic>Nations and Nationalism</jats:italic> and Hobsbawm and Ranger's <jats:italic>The Invention of Tradition</jats:italic> is commonly treated as the central moment in the consolidation of nationalism studies, the article argues that many of the field's later theoretical tensions were already visible in 1982 through John Breuilly's <jats:italic>Nationalism and the State</jats:italic> and John Armstrong's <jats:italic>Nations Before Nationalism</jats:italic> . Through a comparative intellectual history of both works, the article reconstructs the emergence of two major theoretical orientations: political modernism and historical‐symbolic analysis. It further argues that later interventions by Gellner, Anderson, Hobsbawm and Anthony D. Smith can largely be interpreted as reformulations and systematisations of tensions already present in these earlier texts. </jats:p>",
-    "lang": "en",
-    "source_theme": "",
-    "via": "crossref"
-   }
-  },
-  {
-   "kind": "paper",
-   "title": "Industrialization and Assimilation: Understanding Ethnic Change in the Modern World By Elliot D.Green, Cambridge: Cambridge University Press, 2023. 279 pp. £80.00 (hbk). ISBN: 978‐1‐00‐926837‐0",
-   "url": "https://doi.org/10.1111/nana.70133",
-   "source": "Nations and Nationalism",
-   "date": "2026-11-20",
-   "authors": [
-    "Amanda Lea Robinson"
-   ],
-   "affiliation": "Ohio State University  Columbus Ohio USA",
-   "direction": "",
-   "guangxi_related": false,
-   "verified": true,
-   "evidence": [],
-   "extra": {
-    "summary": "",
     "lang": "en",
     "source_theme": "",
     "via": "crossref"
@@ -3791,6 +3757,174 @@
    "evidence": [],
    "extra": {
     "summary": "",
+    "lang": "en",
+    "source_theme": "",
+    "via": "crossref"
+   }
+  },
+  {
+   "kind": "paper",
+   "title": "Development and the tribal question in India",
+   "url": "https://doi.org/10.1080/14631369.2026.2772788",
+   "source": "Asian Ethnicity",
+   "date": "2026-12-01",
+   "authors": [
+    "Sanjoy Jana"
+   ],
+   "affiliation": "Pondicherry University",
+   "direction": "",
+   "guangxi_related": false,
+   "verified": true,
+   "evidence": [],
+   "extra": {
+    "summary": "",
+    "lang": "en",
+    "source_theme": "",
+    "via": "crossref"
+   }
+  },
+  {
+   "kind": "paper",
+   "title": "Development and the tribal question in India",
+   "url": "https://doi.org/10.1080/14631369.2026.2772788",
+   "source": "Asian Ethnicity",
+   "date": "2026-12-01",
+   "authors": [
+    "Sanjoy Jana"
+   ],
+   "affiliation": "Pondicherry University",
+   "direction": "",
+   "guangxi_related": false,
+   "verified": true,
+   "evidence": [],
+   "extra": {
+    "summary": "",
+    "lang": "en",
+    "source_theme": "",
+    "via": "crossref"
+   }
+  },
+  {
+   "kind": "paper",
+   "title": "The Everyday Discipline of Judges in China’s Criminal Justice",
+   "url": "https://doi.org/10.1177/0920203x261510642",
+   "source": "China Information",
+   "date": "2026-12-01",
+   "authors": [
+    "Sitao Li"
+   ],
+   "affiliation": "National University of",
+   "direction": "",
+   "guangxi_related": false,
+   "verified": true,
+   "evidence": [],
+   "extra": {
+    "summary": "<jats:p>This article examines how the principle of ‘mutual coordination’ structures judicial practice in Chinese criminal courts from a spatial–temporal perspective. While existing scholarship treats coordination as relational, procedural, and institutional features of China’s criminal justice, it pays less attention to how coordination operates in judges’ everyday work. Drawing on Erving Goffman’s microsociological approach, this study provides an ethnographic examination of routine interactions among judges, procurators, and police in the courtrooms. The article shows that coordination generates recurring interactional patterns that intrude into what I term ‘territories of the judiciary’ – the spatial and temporal domains through which judges sustain their professional identity. I argue that such intrusions produce a form of everyday disciplinary power, through which coordination is experienced by judges as situational subordination within their own courts.</jats:p>",
+    "lang": "en",
+    "source_theme": "",
+    "via": "crossref"
+   }
+  },
+  {
+   "kind": "paper",
+   "title": "The Everyday Discipline of Judges in China’s Criminal Justice",
+   "url": "https://doi.org/10.1177/0920203x261510642",
+   "source": "China Information",
+   "date": "2026-12-01",
+   "authors": [
+    "Sitao Li"
+   ],
+   "affiliation": "National University of",
+   "direction": "",
+   "guangxi_related": false,
+   "verified": true,
+   "evidence": [],
+   "extra": {
+    "summary": "<jats:p>This article examines how the principle of ‘mutual coordination’ structures judicial practice in Chinese criminal courts from a spatial–temporal perspective. While existing scholarship treats coordination as relational, procedural, and institutional features of China’s criminal justice, it pays less attention to how coordination operates in judges’ everyday work. Drawing on Erving Goffman’s microsociological approach, this study provides an ethnographic examination of routine interactions among judges, procurators, and police in the courtrooms. The article shows that coordination generates recurring interactional patterns that intrude into what I term ‘territories of the judiciary’ – the spatial and temporal domains through which judges sustain their professional identity. I argue that such intrusions produce a form of everyday disciplinary power, through which coordination is experienced by judges as situational subordination within their own courts.</jats:p>",
+    "lang": "en",
+    "source_theme": "",
+    "via": "crossref"
+   }
+  },
+  {
+   "kind": "paper",
+   "title": "Jakarta’s Future Seascape",
+   "url": "https://doi.org/10.1215/10679847-12782480",
+   "source": "positions",
+   "date": "2026-11-30",
+   "authors": [
+    "Jennifer L. Gaynor"
+   ],
+   "affiliation": "",
+   "direction": "",
+   "guangxi_related": false,
+   "verified": true,
+   "evidence": [],
+   "extra": {
+    "summary": "<jats:title>Abstract</jats:title> <jats:p>Jakarta is sinking and faces treacherous floods, a problem that a public-private partnership aims to address with a giant seawall and a series of retention basins, in which water kept below sea level surrounds human-made islands. The creation of such islands relies on technological advances that make land reclamation possible at an industrial scale. The industrial production of land, in turn, has created a financialized market in future real estate on future land, rife with speculation. However, industrially produced land's impacts on coastal communities and the environment have drawn vocal protest and legal action from North Jakarta's fishing community and their allies. In addressing these threats to their livelihood and potential forced relocation, the fishing community's perspectives and actions, such as sailing en masse to an island under construction to occupy it, reveal an approach from the sea side rather than from the seaside. Drawing on local voices, Indonesian-language news stories, and autoethnographic documentary, this article reveals that arguments about infrastructural imperatives, spectacular nationalistic urban planning imagery, and speculative urbanism driven by anticipated real estate profits do not alone determine the outcomes of construction and urban belonging. Those very fishing communities who would be dispossessed by the building of human-made islands have arrested the seeming inevitability of their constructio",
+    "lang": "en",
+    "source_theme": "",
+    "via": "crossref"
+   }
+  },
+  {
+   "kind": "paper",
+   "title": "Shaping the “Authentic” Mall: Religion, Creativity, and Resistance in Bangkok",
+   "url": "https://doi.org/10.1215/10679847-12782492",
+   "source": "positions",
+   "date": "2026-11-30",
+   "authors": [
+    "Trude Laura Renwick"
+   ],
+   "affiliation": "",
+   "direction": "",
+   "guangxi_related": false,
+   "verified": true,
+   "evidence": [],
+   "extra": {
+    "summary": "<jats:title>Abstract</jats:title> <jats:p>Along the banks of the Chao Phraya River in Bangkok, the national government and private sector are celebrating the establishment of the Charoen Krung Creative District. Drawing on two years of ethnographic fieldwork, this article analyzes how people involved with the Charoen Krung Creative District and its built environment harness spirituality to maintain the neighborhoods' “authenticity.” Focusing on the Icon Siam Mall, this article analyzes the tensions over commodification, patronage, and heritage surrounding its development and shows how Creative City discourse unfolds in dialogue with wider dynamics concerning the interplay of spirituality and commerce in urban Thailand.</jats:p>",
+    "lang": "en",
+    "source_theme": "",
+    "via": "crossref"
+   }
+  },
+  {
+   "kind": "paper",
+   "title": "Jakarta’s Future Seascape",
+   "url": "https://doi.org/10.1215/10679847-12782480",
+   "source": "positions",
+   "date": "2026-11-30",
+   "authors": [
+    "Jennifer L. Gaynor"
+   ],
+   "affiliation": "",
+   "direction": "",
+   "guangxi_related": false,
+   "verified": true,
+   "evidence": [],
+   "extra": {
+    "summary": "<jats:title>Abstract</jats:title> <jats:p>Jakarta is sinking and faces treacherous floods, a problem that a public-private partnership aims to address with a giant seawall and a series of retention basins, in which water kept below sea level surrounds human-made islands. The creation of such islands relies on technological advances that make land reclamation possible at an industrial scale. The industrial production of land, in turn, has created a financialized market in future real estate on future land, rife with speculation. However, industrially produced land's impacts on coastal communities and the environment have drawn vocal protest and legal action from North Jakarta's fishing community and their allies. In addressing these threats to their livelihood and potential forced relocation, the fishing community's perspectives and actions, such as sailing en masse to an island under construction to occupy it, reveal an approach from the sea side rather than from the seaside. Drawing on local voices, Indonesian-language news stories, and autoethnographic documentary, this article reveals that arguments about infrastructural imperatives, spectacular nationalistic urban planning imagery, and speculative urbanism driven by anticipated real estate profits do not alone determine the outcomes of construction and urban belonging. Those very fishing communities who would be dispossessed by the building of human-made islands have arrested the seeming inevitability of their constructio",
+    "lang": "en",
+    "source_theme": "",
+    "via": "crossref"
+   }
+  },
+  {
+   "kind": "paper",
+   "title": "Shaping the “Authentic” Mall: Religion, Creativity, and Resistance in Bangkok",
+   "url": "https://doi.org/10.1215/10679847-12782492",
+   "source": "positions",
+   "date": "2026-11-30",
+   "authors": [
+    "Trude Laura Renwick"
+   ],
+   "affiliation": "",
+   "direction": "",
+   "guangxi_related": false,
+   "verified": true,
+   "evidence": [],
+   "extra": {
+    "summary": "<jats:title>Abstract</jats:title> <jats:p>Along the banks of the Chao Phraya River in Bangkok, the national government and private sector are celebrating the establishment of the Charoen Krung Creative District. Drawing on two years of ethnographic fieldwork, this article analyzes how people involved with the Charoen Krung Creative District and its built environment harness spirituality to maintain the neighborhoods' “authenticity.” Focusing on the Icon Siam Mall, this article analyzes the tensions over commodification, patronage, and heritage surrounding its development and shows how Creative City discourse unfolds in dialogue with wider dynamics concerning the interplay of spirituality and commerce in urban Thailand.</jats:p>",
     "lang": "en",
     "source_theme": "",
     "via": "crossref"
@@ -3803,7 +3937,7 @@
    "ok": true,
    "count": 9,
    "message": "目录解析 9 篇",
-   "elapsed": 4.843129634857178,
+   "elapsed": 1.6283633708953857,
    "kind": "journal"
   },
   {
@@ -3819,7 +3953,7 @@
    "ok": true,
    "count": 15,
    "message": "目录解析 15 篇",
-   "elapsed": 2.0161025524139404,
+   "elapsed": 0.6868617534637451,
    "kind": "journal"
   },
   {
@@ -3843,7 +3977,7 @@
    "ok": true,
    "count": 19,
    "message": "目录解析 19 篇",
-   "elapsed": 0.9267466068267822,
+   "elapsed": 2.5845255851745605,
    "kind": "journal"
   },
   {
@@ -3851,7 +3985,7 @@
    "ok": true,
    "count": 24,
    "message": "目录解析 24 篇",
-   "elapsed": 4.78745698928833,
+   "elapsed": 0.869037389755249,
    "kind": "journal"
   },
   {
@@ -3859,7 +3993,7 @@
    "ok": true,
    "count": 16,
    "message": "目录解析 16 篇",
-   "elapsed": 3.659231185913086,
+   "elapsed": 0.8393993377685547,
    "kind": "journal"
   },
   {
@@ -3867,7 +4001,7 @@
    "ok": true,
    "count": 9,
    "message": "目录解析 9 篇",
-   "elapsed": 3.196606159210205,
+   "elapsed": 0.4544792175292969,
    "kind": "journal"
   },
   {
@@ -3875,7 +4009,7 @@
    "ok": true,
    "count": 26,
    "message": "目录解析 26 篇",
-   "elapsed": 2.502662181854248,
+   "elapsed": 0.6957376003265381,
    "kind": "journal"
   },
   {
@@ -3891,7 +4025,7 @@
    "ok": true,
    "count": 0,
    "message": "通知 0 条，下钻得课题 0 条",
-   "elapsed": 1.3685550689697266,
+   "elapsed": 0.9189534187316895,
    "kind": "project"
   },
   {
@@ -3899,23 +4033,23 @@
    "ok": true,
    "count": 0,
    "message": "通知 0 条，下钻得课题 0 条",
-   "elapsed": 0.8604147434234619,
+   "elapsed": 0.8674595355987549,
    "kind": "project"
   },
   {
    "name": "全国哲学社会科学工作办公室·专项与后期资助",
    "ok": true,
-   "count": 0,
-   "message": "通知 0 条，下钻得课题 0 条",
-   "elapsed": 0.5903172492980957,
+   "count": 1,
+   "message": "通知 1 条，下钻得课题 0 条",
+   "elapsed": 1.5306272506713867,
    "kind": "project"
   },
   {
    "name": "全国哲学社会科学工作办公室·通知公告",
    "ok": true,
-   "count": 1,
-   "message": "通知 1 条，下钻得课题 0 条",
-   "elapsed": 0.9202625751495361,
+   "count": 2,
+   "message": "通知 2 条，下钻得课题 0 条",
+   "elapsed": 1.1858570575714111,
    "kind": "project"
   },
   {
@@ -3923,7 +4057,7 @@
    "ok": true,
    "count": 0,
    "message": "通知 0 条，下钻得课题 0 条",
-   "elapsed": 2.030113458633423,
+   "elapsed": 3.8741321563720703,
    "kind": "project"
   },
   {
@@ -3931,7 +4065,7 @@
    "ok": true,
    "count": 0,
    "message": "通知 0 条，下钻得课题 0 条",
-   "elapsed": 1.5639545917510986,
+   "elapsed": 2.8501393795013428,
    "kind": "project"
   },
   {
@@ -3939,7 +4073,7 @@
    "ok": false,
    "count": 0,
    "message": "403 Client Error: Forbidden for url: http://fz.people.com.cn/skygb/sk/index.php/Index/seach?xktype=%E6%B0%91%E6%97%8F%E5%AD%A6&lxtime=2026&xmtype=0&pznum=&xmname=&xmleader=&zyzw=0&gzdw=&dwtype=0&szdq=0&ssxt=",
-   "elapsed": 11.370362758636475,
+   "elapsed": 10.761095523834229,
    "kind": "project"
   },
   {
@@ -3947,31 +4081,31 @@
    "ok": true,
    "count": 2,
    "message": "crossref: 近 14 天 2 篇",
-   "elapsed": 5.5532755851745605,
+   "elapsed": 7.775975465774536,
    "kind": "journal"
   },
   {
    "name": "国外期刊·American Ethnologist",
    "ok": true,
-   "count": 12,
-   "message": "crossref: 近 14 天 12 篇",
-   "elapsed": 6.966708183288574,
+   "count": 28,
+   "message": "crossref: 近 14 天 28 篇",
+   "elapsed": 5.196159839630127,
    "kind": "journal"
   },
   {
    "name": "国外期刊·Current Anthropology",
    "ok": true,
-   "count": 0,
-   "message": "crossref: 近 14 天 0 篇",
-   "elapsed": 6.555582523345947,
+   "count": 4,
+   "message": "crossref: 近 14 天 4 篇",
+   "elapsed": 5.252181529998779,
    "kind": "journal"
   },
   {
    "name": "国外期刊·Cultural Anthropology",
    "ok": true,
-   "count": 30,
-   "message": "crossref: 近 14 天 30 篇",
-   "elapsed": 5.072389602661133,
+   "count": 0,
+   "message": "crossref: 近 14 天 0 篇",
+   "elapsed": 5.683224678039551,
    "kind": "journal"
   },
   {
@@ -3979,15 +4113,15 @@
    "ok": true,
    "count": 0,
    "message": "crossref: 近 14 天 0 篇",
-   "elapsed": 4.704094886779785,
+   "elapsed": 7.359945774078369,
    "kind": "journal"
   },
   {
    "name": "国外期刊·Anthropological Theory",
    "ok": true,
-   "count": 0,
-   "message": "crossref: 近 14 天 0 篇",
-   "elapsed": 6.541428804397583,
+   "count": 2,
+   "message": "crossref: 近 14 天 2 篇",
+   "elapsed": 5.941222906112671,
    "kind": "journal"
   },
   {
@@ -3995,31 +4129,31 @@
    "ok": true,
    "count": 0,
    "message": "crossref: 近 14 天 0 篇",
-   "elapsed": 5.428876161575317,
+   "elapsed": 7.268604516983032,
    "kind": "journal"
   },
   {
    "name": "国外期刊·Journal of the Royal Anthropological Institute",
    "ok": true,
-   "count": 6,
-   "message": "crossref: 近 14 天 6 篇",
-   "elapsed": 4.878424406051636,
+   "count": 16,
+   "message": "crossref: 近 14 天 16 篇",
+   "elapsed": 6.650118589401245,
    "kind": "journal"
   },
   {
    "name": "国外期刊·Comparative Studies in Society and History",
    "ok": true,
-   "count": 4,
-   "message": "crossref: 近 14 天 4 篇",
-   "elapsed": 5.202498912811279,
+   "count": 2,
+   "message": "crossref: 近 14 天 2 篇",
+   "elapsed": 6.278771877288818,
    "kind": "journal"
   },
   {
    "name": "国外期刊·Critique of Anthropology",
    "ok": true,
-   "count": 2,
-   "message": "crossref: 近 14 天 2 篇",
-   "elapsed": 6.609874486923218,
+   "count": 0,
+   "message": "crossref: 近 14 天 0 篇",
+   "elapsed": 6.578918218612671,
    "kind": "journal"
   },
   {
@@ -4027,7 +4161,7 @@
    "ok": true,
    "count": 0,
    "message": "crossref: 近 14 天 0 篇",
-   "elapsed": 4.797725200653076,
+   "elapsed": 5.0086047649383545,
    "kind": "journal"
   },
   {
@@ -4035,47 +4169,47 @@
    "ok": true,
    "count": 0,
    "message": "crossref: 近 14 天 0 篇",
-   "elapsed": 6.596190690994263,
+   "elapsed": 6.715838432312012,
    "kind": "journal"
   },
   {
    "name": "国外期刊·Ethnic and Racial Studies",
    "ok": true,
    "count": 0,
-   "message": "crossref: 近 14 天 50 篇，命中专题 0 篇",
-   "elapsed": 4.939930200576782,
+   "message": "crossref: 近 14 天 44 篇，命中专题 0 篇",
+   "elapsed": 6.824815988540649,
    "kind": "journal"
   },
   {
    "name": "国外期刊·Nations and Nationalism",
    "ok": true,
-   "count": 4,
-   "message": "crossref: 近 14 天 14 篇，命中专题 4 篇",
-   "elapsed": 4.912716388702393,
+   "count": 2,
+   "message": "crossref: 近 14 天 12 篇，命中专题 2 篇",
+   "elapsed": 6.543431043624878,
    "kind": "journal"
   },
   {
    "name": "国外期刊·Ethnicities",
    "ok": true,
    "count": 2,
-   "message": "crossref: 近 14 天 12 篇，命中专题 2 篇",
-   "elapsed": 4.795349597930908,
+   "message": "crossref: 近 14 天 10 篇，命中专题 2 篇",
+   "elapsed": 5.37104868888855,
    "kind": "journal"
   },
   {
    "name": "国外期刊·Journal of Ethnic and Migration Studies",
    "ok": true,
    "count": 2,
-   "message": "crossref: 近 14 天 56 篇，命中专题 2 篇",
-   "elapsed": 4.961472749710083,
+   "message": "crossref: 近 14 天 16 篇，命中专题 2 篇",
+   "elapsed": 6.469693183898926,
    "kind": "journal"
   },
   {
    "name": "国外期刊·Asian Ethnicity",
    "ok": true,
-   "count": 0,
-   "message": "crossref: 近 14 天 6 篇，命中专题 0 篇",
-   "elapsed": 5.018429517745972,
+   "count": 2,
+   "message": "crossref: 近 14 天 6 篇，命中专题 2 篇",
+   "elapsed": 8.991896629333496,
    "kind": "journal"
   },
   {
@@ -4083,15 +4217,15 @@
    "ok": true,
    "count": 0,
    "message": "crossref: 近 14 天 0 篇，命中专题 0 篇",
-   "elapsed": 4.7129905223846436,
+   "elapsed": 5.380342960357666,
    "kind": "journal"
   },
   {
    "name": "国外期刊·The China Quarterly",
    "ok": true,
    "count": 0,
-   "message": "crossref: 近 14 天 6 篇，命中专题 0 篇",
-   "elapsed": 4.748113632202148,
+   "message": "crossref: 近 14 天 2 篇，命中专题 0 篇",
+   "elapsed": 9.20443844795227,
    "kind": "journal"
   },
   {
@@ -4099,7 +4233,7 @@
    "ok": true,
    "count": 0,
    "message": "crossref: 近 14 天 0 篇，命中专题 0 篇",
-   "elapsed": 4.748009443283081,
+   "elapsed": 7.601715564727783,
    "kind": "journal"
   },
   {
@@ -4107,39 +4241,39 @@
    "ok": true,
    "count": 0,
    "message": "crossref: 近 14 天 0 篇，命中专题 0 篇",
-   "elapsed": 5.494025707244873,
+   "elapsed": 5.605642795562744,
    "kind": "journal"
   },
   {
    "name": "国外期刊·China Information",
    "ok": true,
-   "count": 0,
-   "message": "crossref: 近 14 天 2 篇，命中专题 0 篇",
-   "elapsed": 5.001710653305054,
+   "count": 2,
+   "message": "crossref: 近 14 天 2 篇，命中专题 2 篇",
+   "elapsed": 7.952555418014526,
    "kind": "journal"
   },
   {
    "name": "国外期刊·Journal of Contemporary China",
    "ok": true,
    "count": 0,
-   "message": "crossref: 近 14 天 2 篇，命中专题 0 篇",
-   "elapsed": 4.723750114440918,
+   "message": "crossref: 近 14 天 8 篇，命中专题 0 篇",
+   "elapsed": 4.74048113822937,
    "kind": "journal"
   },
   {
    "name": "国外期刊·positions: asia critique",
    "ok": true,
-   "count": 0,
-   "message": "crossref: 近 14 天 0 篇，命中专题 0 篇",
-   "elapsed": 4.718045711517334,
+   "count": 4,
+   "message": "crossref: 近 14 天 16 篇，命中专题 4 篇",
+   "elapsed": 4.988450527191162,
    "kind": "journal"
   },
   {
    "name": "国外期刊·Chinese Sociological Review",
    "ok": true,
    "count": 0,
-   "message": "crossref: 近 14 天 8 篇，命中专题 0 篇",
-   "elapsed": 5.7602763175964355,
+   "message": "crossref: 近 14 天 2 篇，命中专题 0 篇",
+   "elapsed": 7.368943214416504,
    "kind": "journal"
   },
   {
@@ -4147,7 +4281,7 @@
    "ok": false,
    "count": 0,
    "message": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=title_and_abstract.search%3A%28%22ethnic+minority%22+OR+%22ethnic+m",
-   "elapsed": 4.524323225021362,
+   "elapsed": 4.5183022022247314,
    "kind": "journal"
   },
   {
@@ -4155,7 +4289,7 @@
    "ok": false,
    "count": 0,
    "message": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=title_and_abstract.search%3AChina+AND+%28%22ethnic+minority%22+OR+%",
-   "elapsed": 4.533641815185547,
+   "elapsed": 4.547037124633789,
    "kind": "journal"
   },
   {
@@ -4163,7 +4297,7 @@
    "ok": false,
    "count": 0,
    "message": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?filter=title_and_abstract.search%3A%22anthropological+theory%22+OR+%22onto",
-   "elapsed": 4.536259889602661,
+   "elapsed": 4.539798736572266,
    "kind": "journal"
   },
   {
@@ -4171,7 +4305,7 @@
    "ok": true,
    "count": 0,
    "message": "目录 12 篇，命中专题 0 篇",
-   "elapsed": 5.581212759017944,
+   "elapsed": 2.1555888652801514,
    "kind": "journal"
   },
   {
@@ -4179,7 +4313,7 @@
    "ok": true,
    "count": 0,
    "message": "目录 10 篇，命中专题 0 篇",
-   "elapsed": 1.8216063976287842,
+   "elapsed": 0.6916189193725586,
    "kind": "journal"
   },
   {
@@ -4187,7 +4321,7 @@
    "ok": true,
    "count": 0,
    "message": "目录 8 篇，命中专题 0 篇",
-   "elapsed": 1.8347387313842773,
+   "elapsed": 0.5483543872833252,
    "kind": "journal"
   },
   {
@@ -4195,23 +4329,23 @@
    "ok": true,
    "count": 0,
    "message": "目录 14 篇，命中专题 0 篇",
-   "elapsed": 1.3128249645233154,
+   "elapsed": 0.4451305866241455,
    "kind": "journal"
   },
   {
    "name": "专题期刊·学术月刊",
    "ok": true,
    "count": 0,
-   "message": "目录 17 篇，命中专题 0 篇",
-   "elapsed": 1.3694605827331543,
+   "message": "目录 22 篇，命中专题 0 篇",
+   "elapsed": 0.6956706047058105,
    "kind": "journal"
   },
   {
    "name": "专题期刊·开放时代",
    "ok": true,
    "count": 0,
-   "message": "目录 12 篇，命中专题 0 篇",
-   "elapsed": 2.038790464401245,
+   "message": "目录 14 篇，命中专题 0 篇",
+   "elapsed": 1.8152072429656982,
    "kind": "journal"
   },
   {
@@ -4219,7 +4353,7 @@
    "ok": true,
    "count": 0,
    "message": "目录 21 篇，命中专题 0 篇",
-   "elapsed": 1.4008760452270508,
+   "elapsed": 1.3827037811279297,
    "kind": "journal"
   },
   {
@@ -4227,7 +4361,7 @@
    "ok": true,
    "count": 0,
    "message": "目录 19 篇，命中专题 0 篇",
-   "elapsed": 1.125324010848999,
+   "elapsed": 0.6609077453613281,
    "kind": "journal"
   },
   {
@@ -4235,7 +4369,7 @@
    "ok": true,
    "count": 0,
    "message": "目录 19 篇，命中专题 0 篇",
-   "elapsed": 2.6736955642700195,
+   "elapsed": 0.7440800666809082,
    "kind": "journal"
   },
   {
@@ -4243,7 +4377,7 @@
    "ok": true,
    "count": 0,
    "message": "目录 18 篇，命中专题 0 篇",
-   "elapsed": 1.3376102447509766,
+   "elapsed": 0.6888759136199951,
    "kind": "journal"
   },
   {
@@ -4251,7 +4385,7 @@
    "ok": true,
    "count": 0,
    "message": "目录 20 篇，命中专题 0 篇",
-   "elapsed": 1.21921968460083,
+   "elapsed": 0.9956440925598145,
    "kind": "journal"
   },
   {
@@ -4259,7 +4393,7 @@
    "ok": true,
    "count": 0,
    "message": "目录 13 篇，命中专题 0 篇",
-   "elapsed": 4.230588436126709,
+   "elapsed": 0.6002535820007324,
    "kind": "journal"
   },
   {
@@ -4267,7 +4401,7 @@
    "ok": true,
    "count": 0,
    "message": "目录 17 篇，命中专题 0 篇",
-   "elapsed": 1.1845622062683105,
+   "elapsed": 1.1658742427825928,
    "kind": "journal"
   },
   {
@@ -4275,7 +4409,7 @@
    "ok": true,
    "count": 0,
    "message": "目录 20 篇，命中专题 0 篇",
-   "elapsed": 1.290999174118042,
+   "elapsed": 0.7465376853942871,
    "kind": "journal"
   },
   {
@@ -4283,7 +4417,7 @@
    "ok": true,
    "count": 0,
    "message": "目录 24 篇，命中专题 0 篇",
-   "elapsed": 5.4185709953308105,
+   "elapsed": 0.7165734767913818,
    "kind": "journal"
   },
   {
@@ -4291,7 +4425,7 @@
    "ok": true,
    "count": 0,
    "message": "目录 14 篇，命中专题 0 篇",
-   "elapsed": 1.5289742946624756,
+   "elapsed": 1.369290828704834,
    "kind": "journal"
   },
   {
@@ -4299,7 +4433,7 @@
    "ok": true,
    "count": 0,
    "message": "目录 14 篇，命中专题 0 篇",
-   "elapsed": 1.3722326755523682,
+   "elapsed": 0.6527149677276611,
    "kind": "journal"
   }
  ]
